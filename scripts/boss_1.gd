@@ -151,7 +151,7 @@ func _dash_state(_delta: float) -> void:
 	
 	# Check if close enough to stop dashing
 	var distance_to_player = global_position.distance_to(player.global_position)
-	if distance_to_player < -400:  # Stop a bit before threshold
+	if distance_to_player < ATTACK_DISTANCE_THRESHOLD:
 		print("Dash complete, switching to WALK")
 		_change_state(State.WALK)
 
