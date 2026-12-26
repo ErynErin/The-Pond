@@ -380,5 +380,5 @@ func _on_player_detector_body_entered(body: Node2D) -> void:
 		$PlayerDetector.queue_free()
 
 func _on_hurt_box_area_entered(area: Area2D) -> void:
-	if area.is_in_group("player_attack"):
+	if area is HitBox and area.owner != null and area.owner.is_in_group("player"):
 		take_damage(1)
