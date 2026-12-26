@@ -1,4 +1,4 @@
-[gd_scene load_steps=17 format=3 uid="uid://ctw57l6kowhya"]
+[gd_scene format=3 uid="uid://ctw57l6kowhya"]
 
 [ext_resource type="Script" uid="uid://c0t2fkbp051yy" path="res://scripts/pause_menu.gd" id="1_myx47"]
 [ext_resource type="Texture2D" uid="uid://ck0c0yhdgvau2" path="res://assets/GUI/Menu Assets/Continue_Paused.png" id="2_bl585"]
@@ -60,7 +60,7 @@ axis_stretch_horizontal = 2
 axis_stretch_vertical = 2
 modulate_color = Color(1.2, 1.2, 1.2, 1)
 
-[node name="Pause Menu" type="Control"]
+[node name="Pause Menu" type="Control" unique_id=577260487]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -69,7 +69,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_myx47")
 
-[node name="ColorRect2" type="ColorRect" parent="."]
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=2062912619]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -78,7 +78,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 0.27451)
 
-[node name="VBoxContainer" type="VBoxContainer" parent="."]
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=452788502]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -93,10 +93,10 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 20
 
-[node name="Continue" type="Button" parent="VBoxContainer"]
-layout_direction = 4
+[node name="Continue" type="Button" parent="VBoxContainer" unique_id=1244678416]
 layout_mode = 2
 size_flags_vertical = 3
+layout_direction = 4
 theme_override_styles/normal = SubResource("StyleBoxTexture_w67w4")
 theme_override_styles/pressed = SubResource("StyleBoxTexture_mko1u")
 theme_override_styles/hover = SubResource("StyleBoxTexture_feath")
@@ -105,10 +105,10 @@ theme_override_styles/focus = SubResource("StyleBoxTexture_mko1u")
 toggle_mode = true
 button_group = SubResource("ButtonGroup_feath")
 
-[node name="Options" type="Button" parent="VBoxContainer"]
-layout_direction = 4
+[node name="Options" type="Button" parent="VBoxContainer" unique_id=750374973]
 layout_mode = 2
 size_flags_vertical = 3
+layout_direction = 4
 theme_override_styles/normal = SubResource("StyleBoxTexture_3pfkw")
 theme_override_styles/pressed = SubResource("StyleBoxTexture_sipkl")
 theme_override_styles/hover = SubResource("StyleBoxTexture_eir0s")
@@ -117,10 +117,10 @@ theme_override_styles/focus = SubResource("StyleBoxTexture_sipkl")
 toggle_mode = true
 button_group = SubResource("ButtonGroup_feath")
 
-[node name="Quit" type="Button" parent="VBoxContainer"]
-layout_direction = 4
+[node name="Quit" type="Button" parent="VBoxContainer" unique_id=1138772013]
 layout_mode = 2
 size_flags_vertical = 3
+layout_direction = 4
 theme_override_styles/normal = SubResource("StyleBoxTexture_m20o5")
 theme_override_styles/pressed = SubResource("StyleBoxTexture_feba6")
 theme_override_styles/hover = SubResource("StyleBoxTexture_2uduj")
@@ -129,11 +129,11 @@ theme_override_styles/focus = SubResource("StyleBoxTexture_feba6")
 toggle_mode = true
 button_group = SubResource("ButtonGroup_feath")
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=441579015]
 stream = ExtResource("5_w67w4")
 bus = &"SFX"
 
-[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="."]
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="." unique_id=708161828]
 stream = ExtResource("6_sipkl")
 bus = &"SFX"
 

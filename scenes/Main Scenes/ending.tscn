@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=3 uid="uid://cfj2h3a86oaxn"]
+[gd_scene format=3 uid="uid://cfj2h3a86oaxn"]
 
 [ext_resource type="Script" uid="uid://ckcjk8fgc0y52" path="res://scripts/ending.gd" id="1_vl68m"]
 [ext_resource type="VideoStream" uid="uid://bjwv8qwhl6j6o" path="res://assets/Videos/outroogv.ogv" id="2_vl68m"]
@@ -120,7 +120,7 @@ _data = {
 &"wait": SubResource("Animation_17qp2")
 }
 
-[node name="Control" type="Control"]
+[node name="Control" type="Control" unique_id=317980299]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -129,7 +129,7 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_vl68m")
 
-[node name="ColorRect2" type="ColorRect" parent="."]
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=2102998810]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -138,7 +138,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 1)
 
-[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="."]
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="." unique_id=1148992365]
 layout_mode = 0
 offset_right = 1920.0
 offset_bottom = 1080.0
@@ -146,7 +146,7 @@ stream = ExtResource("2_vl68m")
 autoplay = true
 expand = true
 
-[node name="ColorRect" type="ColorRect" parent="."]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=537801103]
 self_modulate = Color(1, 1, 1, 0)
 layout_mode = 1
 anchors_preset = 15
@@ -156,7 +156,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 1)
 
-[node name="Label" type="Label" parent="."]
+[node name="Label" type="Label" parent="." unique_id=1238542582]
 self_modulate = Color(1, 1, 1, 0)
 layout_mode = 1
 anchors_preset = 8
@@ -185,9 +185,7 @@ Fatima Eryn Egusquiza"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Animation" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_17qp2")
-}
+[node name="Animation" type="AnimationPlayer" parent="." unique_id=2087862028]
+libraries/ = SubResource("AnimationLibrary_17qp2")
 
 [connection signal="finished" from="VideoStreamPlayer" to="." method="_on_video_stream_player_finished"]

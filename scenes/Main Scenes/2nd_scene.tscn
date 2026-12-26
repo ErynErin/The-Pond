@@ -1,4 +1,4 @@
-[gd_scene load_steps=61 format=4 uid="uid://cfv4f6bi46hrx"]
+[gd_scene format=4 uid="uid://cfv4f6bi46hrx"]
 
 [ext_resource type="Script" uid="uid://bht730yy73mmk" path="res://scenes/Main Scenes/2nd_scene.gd" id="1_3xvx2"]
 [ext_resource type="Shader" uid="uid://bwnej1yl2rc5h" path="res://assets/Shaders/water_shader.gdshader" id="6_42ul7"]
@@ -134,116 +134,116 @@ size = Vector2(80.125, 1594)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lny5s"]
 size = Vector2(8.6, 153.238)
 
-[node name="Ted Game 2" type="Node2D"]
+[node name="Ted Game 2" type="Node2D" unique_id=1781071748]
 script = ExtResource("1_3xvx2")
 
-[node name="Parallax2D" type="Parallax2D" parent="."]
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=388076892]
 physics_interpolation_mode = 0
 
-[node name="ParallaxBackground2" type="ParallaxBackground" parent="Parallax2D"]
+[node name="ParallaxBackground2" type="ParallaxBackground" parent="Parallax2D" unique_id=1694619397]
 scale = Vector2(1.5, 1.5)
 transform = Transform2D(1.5, 0, 0, 1.5, 0, 0)
 
-[node name="ParallaxLayer" type="ParallaxLayer" parent="Parallax2D/ParallaxBackground2"]
+[node name="ParallaxLayer" type="ParallaxLayer" parent="Parallax2D/ParallaxBackground2" unique_id=1577564310]
 motion_scale = Vector2(0.1, 1)
 motion_mirroring = Vector2(4096, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="Parallax2D/ParallaxBackground2/ParallaxLayer"]
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D/ParallaxBackground2/ParallaxLayer" unique_id=2122192263]
 position = Vector2(0, -42.666626)
 scale = Vector2(1.6, 1.6)
 texture = ExtResource("7_aqdem")
 
-[node name="ParallaxLayer6" type="ParallaxLayer" parent="Parallax2D/ParallaxBackground2"]
+[node name="ParallaxLayer6" type="ParallaxLayer" parent="Parallax2D/ParallaxBackground2" unique_id=1941989076]
 motion_scale = Vector2(0.1, 1)
 motion_mirroring = Vector2(4096, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="Parallax2D/ParallaxBackground2/ParallaxLayer6"]
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D/ParallaxBackground2/ParallaxLayer6" unique_id=877340356]
 position = Vector2(2048, -42.666626)
 scale = Vector2(1.6, 1.6)
 texture = ExtResource("7_aqdem")
 flip_h = true
 
-[node name="ParallaxLayer2" type="ParallaxLayer" parent="Parallax2D/ParallaxBackground2"]
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="Parallax2D/ParallaxBackground2" unique_id=886701237]
 motion_scale = Vector2(0.3, 1)
 motion_mirroring = Vector2(4096, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="Parallax2D/ParallaxBackground2/ParallaxLayer2"]
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D/ParallaxBackground2/ParallaxLayer2" unique_id=238564554]
 position = Vector2(0, -42.666626)
 scale = Vector2(1.6, 1.6)
 texture = ExtResource("8_w82rq")
 
-[node name="ParallaxLayer8" type="ParallaxLayer" parent="Parallax2D/ParallaxBackground2"]
+[node name="ParallaxLayer8" type="ParallaxLayer" parent="Parallax2D/ParallaxBackground2" unique_id=494857106]
 motion_scale = Vector2(0.3, 1)
 motion_mirroring = Vector2(4096, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="Parallax2D/ParallaxBackground2/ParallaxLayer8"]
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D/ParallaxBackground2/ParallaxLayer8" unique_id=501681549]
 position = Vector2(2048, -42.666626)
 scale = Vector2(1.6, 1.6)
 texture = ExtResource("8_w82rq")
 flip_h = true
 
-[node name="ParallaxLayer3" type="ParallaxLayer" parent="Parallax2D/ParallaxBackground2"]
+[node name="ParallaxLayer3" type="ParallaxLayer" parent="Parallax2D/ParallaxBackground2" unique_id=48772629]
 motion_scale = Vector2(0.4, 1)
 motion_mirroring = Vector2(4096, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="Parallax2D/ParallaxBackground2/ParallaxLayer3"]
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D/ParallaxBackground2/ParallaxLayer3" unique_id=1889193974]
 position = Vector2(133.333, -42.666626)
 scale = Vector2(1.80833, 1.6)
 texture = ExtResource("9_rjjk6")
 
-[node name="ParallaxLayer9" type="ParallaxLayer" parent="Parallax2D/ParallaxBackground2"]
+[node name="ParallaxLayer9" type="ParallaxLayer" parent="Parallax2D/ParallaxBackground2" unique_id=1207323637]
 motion_scale = Vector2(0.4, 1)
 motion_mirroring = Vector2(4096, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="Parallax2D/ParallaxBackground2/ParallaxLayer9"]
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D/ParallaxBackground2/ParallaxLayer9" unique_id=1072994636]
 position = Vector2(2048, -42.667)
 scale = Vector2(1.6, 1.6)
 texture = ExtResource("9_rjjk6")
 flip_h = true
 
-[node name="ParallaxLayer4" type="ParallaxLayer" parent="Parallax2D/ParallaxBackground2"]
+[node name="ParallaxLayer4" type="ParallaxLayer" parent="Parallax2D/ParallaxBackground2" unique_id=214432856]
 motion_scale = Vector2(0.6, 1)
 motion_mirroring = Vector2(4096, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="Parallax2D/ParallaxBackground2/ParallaxLayer4"]
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D/ParallaxBackground2/ParallaxLayer4" unique_id=1236005064]
 position = Vector2(0, 70)
 scale = Vector2(2.1, 2.1)
 texture = ExtResource("10_plhnw")
 
-[node name="ParallaxLayer10" type="ParallaxLayer" parent="Parallax2D/ParallaxBackground2"]
+[node name="ParallaxLayer10" type="ParallaxLayer" parent="Parallax2D/ParallaxBackground2" unique_id=1415127606]
 motion_scale = Vector2(0.6, 1)
 motion_mirroring = Vector2(4096, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="Parallax2D/ParallaxBackground2/ParallaxLayer10"]
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D/ParallaxBackground2/ParallaxLayer10" unique_id=1741866644]
 position = Vector2(2500, 70)
 scale = Vector2(2.1, 2.1)
 texture = ExtResource("10_plhnw")
 flip_h = true
 
-[node name="ParallaxLayer5" type="ParallaxLayer" parent="Parallax2D/ParallaxBackground2"]
+[node name="ParallaxLayer5" type="ParallaxLayer" parent="Parallax2D/ParallaxBackground2" unique_id=1385822456]
 motion_scale = Vector2(0.8, 1)
 motion_mirroring = Vector2(4096, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="Parallax2D/ParallaxBackground2/ParallaxLayer5"]
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D/ParallaxBackground2/ParallaxLayer5" unique_id=1732534570]
 position = Vector2(0, -42.666626)
 scale = Vector2(1.6, 1.6)
 texture = ExtResource("11_t7lwq")
 
-[node name="ParallaxLayer11" type="ParallaxLayer" parent="Parallax2D/ParallaxBackground2"]
+[node name="ParallaxLayer11" type="ParallaxLayer" parent="Parallax2D/ParallaxBackground2" unique_id=1981567214]
 motion_scale = Vector2(0.8, 1)
 motion_mirroring = Vector2(4096, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="Parallax2D/ParallaxBackground2/ParallaxLayer11"]
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D/ParallaxBackground2/ParallaxLayer11" unique_id=1622502224]
 position = Vector2(2048, -42.666626)
 scale = Vector2(1.6, 1.6)
 texture = ExtResource("11_t7lwq")
 flip_h = true
 
-[node name="Moving BG NPCs" parent="." instance=ExtResource("10_07et6")]
+[node name="Moving BG NPCs" parent="." unique_id=1457222751 instance=ExtResource("10_07et6")]
 position = Vector2(-4840, -1182)
 scale = Vector2(0.845, 0.845)
 
-[node name="Shader" type="Sprite2D" parent="."]
+[node name="Shader" type="Sprite2D" parent="." unique_id=38608001]
 material = SubResource("ShaderMaterial_5l5e4")
 position = Vector2(1572.93, -103.272)
 rotation = 0.015708
@@ -252,19 +252,19 @@ texture = ExtResource("7_rrk3c")
 region_enabled = true
 region_rect = Rect2(0, 0, 10000, 1000)
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=607669583]
 texture_repeat = 2
 scale = Vector2(2.4, 2.4)
 texture = ExtResource("6_lny5s")
 region_enabled = true
 region_rect = Rect2(0, 0, 15000, 720)
 
-[node name="GUI" type="CanvasLayer" parent="."]
+[node name="GUI" type="CanvasLayer" parent="." unique_id=957958123]
 layer = 10
 scale = Vector2(0.6, 0.6)
 transform = Transform2D(0.6, 0, 0, 0.6, 0, 0)
 
-[node name="HealthBar" type="ProgressBar" parent="GUI"]
+[node name="HealthBar" type="ProgressBar" parent="GUI" unique_id=1685852076]
 offset_left = 458.0
 offset_top = 157.0
 offset_right = 787.0
@@ -276,12 +276,12 @@ theme_override_styles/fill = SubResource("StyleBoxFlat_goyj0")
 value = 50.0
 script = ExtResource("11_x2w7c")
 
-[node name="Gen UI" type="TextureRect" parent="GUI"]
+[node name="Gen UI" type="TextureRect" parent="GUI" unique_id=1144724242]
 offset_right = 3206.4
 offset_bottom = 1803.6
 texture = ExtResource("7_ysw53")
 
-[node name="PauseButton" type="Button" parent="GUI"]
+[node name="PauseButton" type="Button" parent="GUI" unique_id=292837776]
 modulate = Color(1, 1, 1, 0)
 offset_left = 78.0
 offset_top = 95.0
@@ -289,7 +289,7 @@ offset_right = 348.0
 offset_bottom = 310.0
 script = ExtResource("8_3xvx2")
 
-[node name="Coin Icon" type="TextureRect" parent="GUI"]
+[node name="Coin Icon" type="TextureRect" parent="GUI" unique_id=791734870]
 offset_left = 400.0
 offset_top = 251.667
 offset_right = 445.0
@@ -297,7 +297,7 @@ offset_bottom = 298.667
 scale = Vector2(1.2, 1.2)
 texture = ExtResource("10_6u0xl")
 
-[node name="Coins" type="Label" parent="GUI"]
+[node name="Coins" type="Label" parent="GUI" unique_id=1203902827]
 offset_left = 476.667
 offset_top = 246.667
 offset_right = 578.667
@@ -309,7 +309,7 @@ theme_override_font_sizes/font_size = 50
 text = "00"
 script = ExtResource("14_c37bx")
 
-[node name="ScreenFade" type="ColorRect" parent="GUI"]
+[node name="ScreenFade" type="ColorRect" parent="GUI" unique_id=2140696364]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -318,73 +318,73 @@ grow_vertical = 2
 scale = Vector2(1.67, 1.67)
 color = Color(0, 0, 0, 1)
 
-[node name="Objectives" parent="GUI" instance=ExtResource("13_6u0xl")]
+[node name="Objectives" parent="GUI" unique_id=1779537263 instance=ExtResource("13_6u0xl")]
 anchors_preset = -1
 scale = Vector2(1.67, 1.67)
 
-[node name="merchant shop" parent="GUI" instance=ExtResource("14_dwpsk")]
+[node name="merchant shop" parent="GUI" unique_id=1258456810 instance=ExtResource("14_dwpsk")]
 visible = false
 scale = Vector2(1.67, 1.67)
 
-[node name="Pause Menu" parent="GUI" instance=ExtResource("15_2npaq")]
+[node name="Pause Menu" parent="GUI" unique_id=1119017286 instance=ExtResource("15_2npaq")]
 process_mode = 1
 visible = false
 offset_right = 958.0
 offset_bottom = 546.0
 scale = Vector2(1.11, 1.11)
 
-[node name="Options" parent="GUI" instance=ExtResource("15_3xvx2")]
+[node name="Options" parent="GUI" unique_id=2111411461 instance=ExtResource("15_3xvx2")]
 visible = false
 scale = Vector2(1.67, 1.67)
 
-[node name="Food" type="Node2D" parent="."]
+[node name="Food" type="Node2D" parent="." unique_id=307830396]
 position = Vector2(0, 200)
 metadata/_edit_lock_ = true
 
-[node name="food" parent="Food" instance=ExtResource("18_whigq")]
+[node name="food" parent="Food" unique_id=85181108 instance=ExtResource("18_whigq")]
 position = Vector2(-1451, 355)
 scale = Vector2(1.3, 1.3)
 
-[node name="food6" parent="Food" instance=ExtResource("18_whigq")]
+[node name="food6" parent="Food" unique_id=1014119267 instance=ExtResource("18_whigq")]
 position = Vector2(8088, -320)
 scale = Vector2(1.3, 1.3)
 
-[node name="food7" parent="Food" instance=ExtResource("18_whigq")]
+[node name="food7" parent="Food" unique_id=2140185841 instance=ExtResource("18_whigq")]
 position = Vector2(8088, 32)
 scale = Vector2(1.3, 1.3)
 
-[node name="food2" parent="Food" instance=ExtResource("18_whigq")]
+[node name="food2" parent="Food" unique_id=838418896 instance=ExtResource("18_whigq")]
 position = Vector2(4520, -560)
 scale = Vector2(1.3, 1.3)
 
-[node name="food3" parent="Food" instance=ExtResource("18_whigq")]
+[node name="food3" parent="Food" unique_id=1034508216 instance=ExtResource("18_whigq")]
 position = Vector2(2728, -512)
 scale = Vector2(1.3, 1.3)
 
-[node name="food4" parent="Food" instance=ExtResource("18_whigq")]
+[node name="food4" parent="Food" unique_id=373640181 instance=ExtResource("18_whigq")]
 position = Vector2(248, 200)
 scale = Vector2(1.3, 1.3)
 
-[node name="food5" parent="Food" instance=ExtResource("18_whigq")]
+[node name="food5" parent="Food" unique_id=1374617327 instance=ExtResource("18_whigq")]
 position = Vector2(2248, 104)
 scale = Vector2(1.3, 1.3)
 
-[node name="CanvasModulate" type="CanvasModulate" parent="."]
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=460758909]
 position = Vector2(-1082.08, 27.6356)
 scale = Vector2(3.92913, 4.3)
 color = Color(0.58431375, 0.58431375, 0.58431375, 1)
 
-[node name="Parallax2D2" type="Parallax2D" parent="."]
+[node name="Parallax2D2" type="Parallax2D" parent="." unique_id=581315556]
 
-[node name="ParallaxBackground" type="ParallaxBackground" parent="Parallax2D2"]
+[node name="ParallaxBackground" type="ParallaxBackground" parent="Parallax2D2" unique_id=400253104]
 layer = 0
 
-[node name="ParallaxLayer7" type="ParallaxLayer" parent="Parallax2D2/ParallaxBackground"]
+[node name="ParallaxLayer7" type="ParallaxLayer" parent="Parallax2D2/ParallaxBackground" unique_id=976515182]
 z_index = 6
 motion_scale = Vector2(1.1, 1)
 motion_mirroring = Vector2(4096, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="Parallax2D2/ParallaxBackground/ParallaxLayer7"]
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D2/ParallaxBackground/ParallaxLayer7" unique_id=937965833]
 modulate = Color(0.69965345, 0.6996535, 0.69965315, 1)
 z_index = 6
 position = Vector2(0, -150)
@@ -392,12 +392,12 @@ scale = Vector2(2, 2)
 texture = ExtResource("7_dj1db")
 offset = Vector2(0, 100)
 
-[node name="ParallaxLayer12" type="ParallaxLayer" parent="Parallax2D2/ParallaxBackground"]
+[node name="ParallaxLayer12" type="ParallaxLayer" parent="Parallax2D2/ParallaxBackground" unique_id=1630189828]
 z_index = 6
 motion_scale = Vector2(1.1, 1)
 motion_mirroring = Vector2(4096, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="Parallax2D2/ParallaxBackground/ParallaxLayer12"]
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D2/ParallaxBackground/ParallaxLayer12" unique_id=1257904798]
 modulate = Color(0.69965345, 0.6996535, 0.69965315, 1)
 z_index = 6
 position = Vector2(2600, -150)
@@ -405,130 +405,130 @@ scale = Vector2(2, 2)
 texture = ExtResource("7_dj1db")
 offset = Vector2(0, 100)
 
-[node name="World Boundaries" type="Node2D" parent="."]
+[node name="World Boundaries" type="Node2D" parent="." unique_id=175492284]
 position = Vector2(1, 68)
 
-[node name="top" type="StaticBody2D" parent="World Boundaries"]
+[node name="top" type="StaticBody2D" parent="World Boundaries" unique_id=2101017800]
 position = Vector2(7, -940)
 rotation = 3.14159
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="World Boundaries/top"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="World Boundaries/top" unique_id=980566802]
 position = Vector2(-4.00001, -68)
 shape = SubResource("WorldBoundaryShape2D_vksdc")
 
-[node name="bottom" type="StaticBody2D" parent="World Boundaries"]
+[node name="bottom" type="StaticBody2D" parent="World Boundaries" unique_id=1678429895]
 position = Vector2(1, 579)
 collision_layer = 15
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="World Boundaries/bottom"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="World Boundaries/bottom" unique_id=763822176]
 position = Vector2(-2, -623)
 shape = SubResource("WorldBoundaryShape2D_ssd1q")
 
-[node name="left" type="StaticBody2D" parent="World Boundaries"]
+[node name="left" type="StaticBody2D" parent="World Boundaries" unique_id=429255688]
 position = Vector2(-990, 0)
 physics_material_override = SubResource("PhysicsMaterial_wkg83")
 
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="World Boundaries/left"]
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="World Boundaries/left" unique_id=1657567054]
 shape = SubResource("WorldBoundaryShape2D_goyj0")
 
-[node name="Merchant" parent="." instance=ExtResource("18_vksdc")]
+[node name="Merchant" parent="." unique_id=425073219 instance=ExtResource("18_vksdc")]
 position = Vector2(11232, 504)
 scale = Vector2(0.15, 0.15)
 
-[node name="Beetle" parent="." instance=ExtResource("23_d0pof")]
+[node name="Beetle" parent="." unique_id=43604852 instance=ExtResource("23_d0pof")]
 position = Vector2(1192, 512)
 scale = Vector2(1.5, 1.5)
 
-[node name="Beetle2" parent="." instance=ExtResource("23_d0pof")]
+[node name="Beetle2" parent="." unique_id=896982583 instance=ExtResource("23_d0pof")]
 position = Vector2(4504, -384)
 scale = Vector2(1.5, 1.5)
 
-[node name="Beetle3" parent="." instance=ExtResource("23_d0pof")]
+[node name="Beetle3" parent="." unique_id=1586010149 instance=ExtResource("23_d0pof")]
 position = Vector2(8936, 440)
 scale = Vector2(1.5, 1.5)
 
-[node name="Worm" parent="." instance=ExtResource("19_wkg83")]
+[node name="Worm" parent="." unique_id=1170384887 instance=ExtResource("19_wkg83")]
 position = Vector2(-1799, 550)
 scale = Vector2(0.5, 0.5)
 
-[node name="Worm2" parent="." instance=ExtResource("19_wkg83")]
+[node name="Worm2" parent="." unique_id=1909122559 instance=ExtResource("19_wkg83")]
 position = Vector2(1448, 536)
 scale = Vector2(0.5, 0.5)
 
-[node name="Worm4" parent="." instance=ExtResource("19_wkg83")]
+[node name="Worm4" parent="." unique_id=89916753 instance=ExtResource("19_wkg83")]
 position = Vector2(5280, -259)
 scale = Vector2(0.5, 0.5)
 
-[node name="Worm3" parent="." instance=ExtResource("19_wkg83")]
+[node name="Worm3" parent="." unique_id=2014231179 instance=ExtResource("19_wkg83")]
 position = Vector2(-88, 552)
 scale = Vector2(0.5, 0.5)
 
-[node name="Worm5" parent="." instance=ExtResource("19_wkg83")]
+[node name="Worm5" parent="." unique_id=59735915 instance=ExtResource("19_wkg83")]
 position = Vector2(8264, 520)
 scale = Vector2(0.5, 0.5)
 
-[node name="Worm7" parent="." instance=ExtResource("19_wkg83")]
+[node name="Worm7" parent="." unique_id=325580598 instance=ExtResource("19_wkg83")]
 position = Vector2(7906, 520)
 scale = Vector2(0.5, 0.5)
 
-[node name="Worm6" parent="." instance=ExtResource("19_wkg83")]
+[node name="Worm6" parent="." unique_id=1689619038 instance=ExtResource("19_wkg83")]
 position = Vector2(9608, 512)
 scale = Vector2(0.5, 0.5)
 
-[node name="Coins" type="Node2D" parent="."]
+[node name="Coins" type="Node2D" parent="." unique_id=1971822884]
 
-[node name="coin" parent="Coins" instance=ExtResource("23_c37bx")]
+[node name="coin" parent="Coins" unique_id=2066899317 instance=ExtResource("23_c37bx")]
 position = Vector2(-778, 562)
 scale = Vector2(0.8, 0.8)
 
-[node name="coin2" parent="Coins" instance=ExtResource("23_c37bx")]
+[node name="coin2" parent="Coins" unique_id=482329003 instance=ExtResource("23_c37bx")]
 position = Vector2(-708, 562)
 scale = Vector2(0.8, 0.8)
 
-[node name="coin3" parent="Coins" instance=ExtResource("23_c37bx")]
+[node name="coin3" parent="Coins" unique_id=463224552 instance=ExtResource("23_c37bx")]
 position = Vector2(6192, -208)
 scale = Vector2(0.8, 0.8)
 
-[node name="coin7" parent="Coins" instance=ExtResource("23_c37bx")]
+[node name="coin7" parent="Coins" unique_id=333170486 instance=ExtResource("23_c37bx")]
 position = Vector2(6976, -120)
 scale = Vector2(0.8, 0.8)
 
-[node name="coin8" parent="Coins" instance=ExtResource("23_c37bx")]
+[node name="coin8" parent="Coins" unique_id=2035774533 instance=ExtResource("23_c37bx")]
 position = Vector2(7608, -120)
 scale = Vector2(0.8, 0.8)
 
-[node name="coin4" parent="Coins" instance=ExtResource("23_c37bx")]
+[node name="coin4" parent="Coins" unique_id=312298188 instance=ExtResource("23_c37bx")]
 position = Vector2(5160, -232)
 scale = Vector2(0.8, 0.8)
 
-[node name="coin5" parent="Coins" instance=ExtResource("23_c37bx")]
+[node name="coin5" parent="Coins" unique_id=1715372492 instance=ExtResource("23_c37bx")]
 position = Vector2(3472, -416)
 scale = Vector2(0.8, 0.8)
 
-[node name="TileMapLayer" type="TileMapLayer" parent="."]
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=959826233]
 position = Vector2(360, 104)
 scale = Vector2(0.13, 0.13)
 tile_map_data = PackedByteArray("AACGAJUAAgABAAEAAACZALkAAwABAAEAAAC7ALkAAwAAAAAAAADdALkAAwABAAAAAAABAbkAAwACAAAAAABrAdD/AQAAAAEAAACQAdD/AQABAAEAAAC1AdD/AQABAAAAAADaAdD/AQACAAAAAACjBUr/AQAAAAEAAADIBUr/AQABAAEAAADtBUr/AQABAAAAAAASBkr/AQACAAAAAAC4Bkn/AQAAAAEAAADdBkn/AQABAAEAAAACB0n/AQACAAEAAAAnB0n/AQACAAEAAABMB0n/AQACAAEAAABxB0n/AQABAAEAAACWB0n/AQACAAEAAAC7B0n/AQABAAAAAADgB0n/AQACAAAAAACnCIL/AQAAAAEAAADMCIL/AQABAAEAAADxCIL/AQACAAEAAAAWCYL/AQACAAEAAAA7CYL/AQACAAEAAABgCYL/AQABAAEAAACFCYL/AQACAAEAAACqCYL/AQABAAAAAADPCYL/AQACAAAAAAA=")
 tile_set = SubResource("TileSet_goyj0")
 
-[node name="CheckpointFlower" parent="." instance=ExtResource("30_6gasr")]
+[node name="CheckpointFlower" parent="." unique_id=812270565 instance=ExtResource("30_6gasr")]
 position = Vector2(-1022, 539)
 scale = Vector2(0.795, 0.795)
 
-[node name="Shadow" type="Sprite2D" parent="."]
+[node name="Shadow" type="Sprite2D" parent="." unique_id=1267786013]
 modulate = Color(1, 1, 1, 0.3137255)
 position = Vector2(-1102, 607.125)
 scale = Vector2(0.2, 0.05249998)
 texture = ExtResource("36_mh7sn")
 offset = Vector2(0, 900)
 
-[node name="player" parent="." instance=ExtResource("17_ysw53")]
+[node name="player" parent="." unique_id=995868930 instance=ExtResource("17_ysw53")]
 z_index = 5
 position = Vector2(-1250, 41)
 scale = Vector2(0.43, 0.43)
 shadow_path = NodePath("../Shadow")
 
-[node name="Camera2D" type="Camera2D" parent="player"]
+[node name="Camera2D" type="Camera2D" parent="player" unique_id=663190293]
 position = Vector2(-43.9999, 742)
 scale = Vector2(0.3, 0.3)
 offset = Vector2(0, -400)
@@ -540,124 +540,124 @@ position_smoothing_enabled = true
 editor_draw_limits = true
 editor_draw_drag_margin = true
 
-[node name="PointLight2D" type="PointLight2D" parent="player/Camera2D"]
+[node name="PointLight2D" type="PointLight2D" parent="player/Camera2D" unique_id=1614665237]
 position = Vector2(133.333, -2713.33)
 scale = Vector2(30.4583, 33.3333)
 energy = 0.3
 texture = SubResource("GradientTexture2D_lny5s")
 texture_scale = 0.68
 
-[node name="Bomber Fish" parent="." instance=ExtResource("25_yxl4q")]
+[node name="Bomber Fish" parent="." unique_id=31721230 instance=ExtResource("25_yxl4q")]
 modulate = Color(0.7953936, 0.9147592, 0.9144255, 1)
 position = Vector2(6592, -400)
 scale = Vector2(0.7, 0.7)
 
-[node name="Bomber Fish2" parent="." instance=ExtResource("25_yxl4q")]
+[node name="Bomber Fish2" parent="." unique_id=233451075 instance=ExtResource("25_yxl4q")]
 modulate = Color(0.7953936, 0.9147592, 0.9144255, 1)
 position = Vector2(2536, -544)
 scale = Vector2(0.7, 0.7)
 
-[node name="StaticBody2D3" parent="." instance=ExtResource("26_2agje")]
+[node name="StaticBody2D3" parent="." unique_id=360762543 instance=ExtResource("26_2agje")]
 position = Vector2(3456, 384)
 scale = Vector2(1.4, 1.4)
 
-[node name="StaticBody2D6" parent="." instance=ExtResource("26_2agje")]
+[node name="StaticBody2D6" parent="." unique_id=423375741 instance=ExtResource("26_2agje")]
 position = Vector2(4656, 408)
 scale = Vector2(1.4, 1.4)
 
-[node name="StaticBody2D7" parent="." instance=ExtResource("26_2agje")]
+[node name="StaticBody2D7" parent="." unique_id=1748841871 instance=ExtResource("26_2agje")]
 position = Vector2(5880, 352)
 scale = Vector2(1.7, 1.7)
 
-[node name="StaticBody2D8" parent="." instance=ExtResource("26_2agje")]
+[node name="StaticBody2D8" parent="." unique_id=1536537568 instance=ExtResource("26_2agje")]
 position = Vector2(7056, 424)
 scale = Vector2(1.4, 1.4)
 
-[node name="StaticBody2D5" parent="." instance=ExtResource("26_f1wsw")]
+[node name="StaticBody2D5" parent="." unique_id=844832470 instance=ExtResource("26_f1wsw")]
 position = Vector2(3472, -416)
 scale = Vector2(0.7, 0.7)
 
-[node name="StaticBody2D2" parent="." instance=ExtResource("27_c7qhk")]
+[node name="StaticBody2D2" parent="." unique_id=68382667 instance=ExtResource("27_c7qhk")]
 position = Vector2(384, 496)
 
-[node name="StaticBody2D11" parent="." instance=ExtResource("27_c7qhk")]
+[node name="StaticBody2D11" parent="." unique_id=536624926 instance=ExtResource("27_c7qhk")]
 position = Vector2(10480, 488)
 
-[node name="StaticBody2D9" parent="." instance=ExtResource("27_c7qhk")]
+[node name="StaticBody2D9" parent="." unique_id=1523912065 instance=ExtResource("27_c7qhk")]
 position = Vector2(5408, -272)
 scale = Vector2(0.3, 0.3)
 
-[node name="StaticBody2D4" parent="." instance=ExtResource("27_c7qhk")]
+[node name="StaticBody2D4" parent="." unique_id=1690225933 instance=ExtResource("27_c7qhk")]
 position = Vector2(4064, -360)
 scale = Vector2(0.2, 0.2)
 
-[node name="Turtle" parent="." instance=ExtResource("29_d0pof")]
+[node name="Turtle" parent="." unique_id=1256193852 instance=ExtResource("29_d0pof")]
 position = Vector2(10888, 480)
 scale = Vector2(0.15, 0.15)
 collision_layer = 0
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=386355818]
 stream = ExtResource("20_ssd1q")
 volume_db = -10.0
 autoplay = true
 parameters/looping = true
 
-[node name="Path2D2" parent="." instance=ExtResource("31_ce7ql")]
+[node name="Path2D2" parent="." unique_id=1617761417 instance=ExtResource("31_ce7ql")]
 position = Vector2(1920, 512)
 curve = SubResource("Curve2D_ce7ql")
 loop = false
 speed = 1.0
 speed_scale = 0.7
 
-[node name="Path2D4" parent="." instance=ExtResource("31_ce7ql")]
+[node name="Path2D4" parent="." unique_id=905797102 instance=ExtResource("31_ce7ql")]
 position = Vector2(2752, 104)
 curve = SubResource("Curve2D_42ul7")
 loop = false
 speed = 1.0
 speed_scale = 0.6
 
-[node name="Path2D" parent="." instance=ExtResource("31_ce7ql")]
+[node name="Path2D" parent="." unique_id=87192238 instance=ExtResource("31_ce7ql")]
 position = Vector2(5912, -168)
 curve = SubResource("Curve2D_b2x53")
 loop = false
 speed = 0.2
 speed_scale = 0.2
 
-[node name="StaticBody2D10" parent="." instance=ExtResource("26_f1wsw")]
+[node name="StaticBody2D10" parent="." unique_id=1051522003 instance=ExtResource("26_f1wsw")]
 position = Vector2(8920, 464)
 
-[node name="Trash Flood" parent="." instance=ExtResource("35_lny5s")]
+[node name="Trash Flood" parent="." unique_id=395812210 instance=ExtResource("35_lny5s")]
 position = Vector2(11400, -100)
 
-[node name="Trash Flood Signal" type="Area2D" parent="."]
+[node name="Trash Flood Signal" type="Area2D" parent="." unique_id=128117038]
 position = Vector2(5000, 0)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Trash Flood Signal"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Trash Flood Signal" unique_id=1330080872]
 position = Vector2(6603, -60)
 shape = SubResource("RectangleShape2D_rrk3c")
 
-[node name="Wall" type="StaticBody2D" parent="."]
+[node name="Wall" type="StaticBody2D" parent="." unique_id=661714321]
 position = Vector2(9667, -147)
 scale = Vector2(10, 10)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Wall"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Wall" unique_id=756431980]
 position = Vector2(179.4, 7.9)
 shape = SubResource("RectangleShape2D_lny5s")
 disabled = true
 
-[node name="JumpPad" parent="." instance=ExtResource("39_mh7sn")]
+[node name="JumpPad" parent="." unique_id=1696270776 instance=ExtResource("39_mh7sn")]
 position = Vector2(857, 553)
 
-[node name="CheckpointFlower2" parent="." instance=ExtResource("30_6gasr")]
+[node name="CheckpointFlower2" parent="." unique_id=272892537 instance=ExtResource("30_6gasr")]
 position = Vector2(13000, 539)
 scale = Vector2(0.795, 0.795)
 
-[node name="Cave" type="Sprite2D" parent="."]
+[node name="Cave" type="Sprite2D" parent="." unique_id=1202840552]
 modulate = Color(0.44705883, 0.6039216, 0.63529414, 1)
 position = Vector2(13170, 370)
 texture = ExtResource("41_6gasr")
 
-[node name="ChangeScene" parent="." instance=ExtResource("18_3xvx2")]
+[node name="ChangeScene" parent="." unique_id=1467043450 instance=ExtResource("18_3xvx2")]
 position = Vector2(13592, 94)
 scale = Vector2(0.35, 5)
 next_scene = "res://scenes/Main Scenes/minigame.tscn"

@@ -1,16 +1,16 @@
-[gd_scene load_steps=3 format=3 uid="uid://wtpm74wh30kh"]
+[gd_scene format=3 uid="uid://wtpm74wh30kh"]
 
 [ext_resource type="Texture2D" uid="uid://c1usxse2cs2f4" path="res://assets/Platforms/Phase 1 Platforms/P1_right.png" id="1_5vomb"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lwicd"]
 size = Vector2(106, 98)
 
-[node name="StaticBody2D" type="StaticBody2D"]
+[node name="StaticBody2D" type="StaticBody2D" unique_id=524903510]
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=597771491]
 texture = ExtResource("1_5vomb")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=599331357]
 position = Vector2(8, 4)
 shape = SubResource("RectangleShape2D_lwicd")
 one_way_collision_margin = 0.0

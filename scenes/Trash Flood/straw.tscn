@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://ch66dq2mx0twg"]
+[gd_scene format=3 uid="uid://ch66dq2mx0twg"]
 
 [ext_resource type="Texture2D" uid="uid://c5iirajw5lgcd" path="res://assets/Sprites/Trash Items/Straw.png" id="1_7dtdo"]
 [ext_resource type="Script" uid="uid://4gd7t7h2xa5t" path="res://scenes/Trash Flood/trash.gd" id="1_eevbn"]
@@ -66,25 +66,23 @@ _data = {
 &"spin": SubResource("Animation_pny62")
 }
 
-[node name="Trash5" type="Node2D"]
+[node name="Trash5" type="Node2D" unique_id=37552393]
 script = ExtResource("1_eevbn")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1329773486]
 scale = Vector2(0.535, 0.535)
 texture = ExtResource("1_7dtdo")
 
-[node name="HitBox" type="Area2D" parent="."]
+[node name="HitBox" type="Area2D" parent="." unique_id=550834091]
 collision_layer = 16
 collision_mask = 8
 script = ExtResource("2_0kfrx")
 damage = 5
 metadata/_custom_type_script = "uid://cfdlbfbudy12s"
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="HitBox"]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="HitBox" unique_id=1349950079]
 polygon = PackedVector2Array(-38, -231, -32, -241, -18, -242, 37, -121, 39, -110, 25, 237, 13, 244, 1, 237, 16, -110)
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_51nri")
-}
-autoplay = "spin"
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1451101812]
+libraries/ = SubResource("AnimationLibrary_51nri")
+autoplay = &"spin"

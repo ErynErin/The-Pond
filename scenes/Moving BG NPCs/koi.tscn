@@ -1,4 +1,4 @@
-[gd_scene load_steps=102 format=3 uid="uid://boafigef4ednd"]
+[gd_scene format=3 uid="uid://boafigef4ednd"]
 
 [ext_resource type="Texture2D" uid="uid://dnoflecx33oie" path="res://assets/Moving Bg NPCs/1st phase/1st phase koi/koi0000.png" id="1_hh7lu"]
 [ext_resource type="Shader" uid="uid://bf1cwsybxhvey" path="res://scenes/Moving BG NPCs/blur.gdshader" id="1_oxkfe"]
@@ -254,7 +254,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("49_4uo4o")
 }],
-"loop": true,
+"loop": 1,
 "name": &"1_koi",
 "speed": 10.0
 }, {
@@ -406,12 +406,12 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("98_bb445")
 }],
-"loop": true,
+"loop": 1,
 "name": &"2_koi",
 "speed": 10.0
 }]
 
-[node name="Koi" type="AnimatedSprite2D"]
+[node name="Koi" type="AnimatedSprite2D" unique_id=837440906]
 material = SubResource("ShaderMaterial_baj0y")
 sprite_frames = SubResource("SpriteFrames_2umpl")
 animation = &"1_koi"

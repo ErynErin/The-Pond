@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=3 uid="uid://c7c0kwribi2cr"]
+[gd_scene format=3 uid="uid://c7c0kwribi2cr"]
 
 [ext_resource type="Script" uid="uid://brcmn31biwd2u" path="res://scenes/Platforms/jump_pad.gd" id="1_8cdj8"]
 [ext_resource type="Texture2D" uid="uid://svb3q2sbc4k4" path="res://assets/Platforms/jump pad 2.png" id="1_nojpv"]
@@ -70,30 +70,28 @@ size = Vector2(71, 110)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8cdj8"]
 size = Vector2(71, 13)
 
-[node name="JumpPad" type="Node2D"]
+[node name="JumpPad" type="Node2D" unique_id=620994720]
 script = ExtResource("1_8cdj8")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1694233702]
 texture = ExtResource("1_nojpv")
 region_enabled = true
 region_rect = Rect2(145.66985, 222.70056, 83.330154, 123.563324)
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D"]
-libraries = {
-&"": SubResource("AnimationLibrary_8cdj8")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D" unique_id=1694989956]
+libraries/ = SubResource("AnimationLibrary_8cdj8")
 speed_scale = 1.5
 
-[node name="StaticBody2D" type="StaticBody2D" parent="."]
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=509674725]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1979947422]
 position = Vector2(-0.5, -1)
 shape = SubResource("RectangleShape2D_nojpv")
 one_way_collision = true
 
-[node name="Area2D" type="Area2D" parent="."]
+[node name="Area2D" type="Area2D" parent="." unique_id=854789393]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1754215496]
 position = Vector2(-0.5, -60.5)
 shape = SubResource("RectangleShape2D_8cdj8")
 

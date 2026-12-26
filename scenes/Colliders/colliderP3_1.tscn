@@ -1,12 +1,12 @@
-[gd_scene load_steps=2 format=3 uid="uid://c41m1bdfj6qws"]
+[gd_scene format=3 uid="uid://c41m1bdfj6qws"]
 
 [ext_resource type="Texture2D" uid="uid://d0r1m4mlg8qgw" path="res://assets/Colliders/P3/broken glass c.png" id="1_ouunt"]
 
-[node name="StaticBody2D" type="StaticBody2D"]
+[node name="StaticBody2D" type="StaticBody2D" unique_id=1334842903]
 collision_layer = 3
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1330561930]
 texture = ExtResource("1_ouunt")
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1585371790]
 polygon = PackedVector2Array(31, -31, 92, 104, 89, 380, 80, 394, -40, 394, -75, 263)

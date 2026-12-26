@@ -1,4 +1,4 @@
-[gd_scene load_steps=25 format=3 uid="uid://b7tgwwcl3asmo"]
+[gd_scene format=3 uid="uid://b7tgwwcl3asmo"]
 
 [ext_resource type="Script" uid="uid://bsuo5draq2jgd" path="res://balloons/balloon.gd" id="1_ije1k"]
 [ext_resource type="Texture2D" uid="uid://c65uusbapqk3s" path="res://assets/Characters/Squid/SQUID/Squid_IDLE_0000.png" id="2_epflp"]
@@ -72,16 +72,16 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("16_5pi18")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idle",
 "speed": 10.0
 }]
 
-[node name="BossBalloon" type="CanvasLayer"]
+[node name="BossBalloon" type="CanvasLayer" unique_id=1100444978]
 layer = 100
 script = ExtResource("1_ije1k")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1114617598]
 position = Vector2(2197, 851)
 scale = Vector2(2.2, 2.2)
 sprite_frames = SubResource("SpriteFrames_mxw73")
@@ -89,7 +89,7 @@ animation = &"idle"
 autoplay = "idle"
 frame_progress = 0.6642722
 
-[node name="Boss" type="TextureRect" parent="."]
+[node name="Boss" type="TextureRect" parent="." unique_id=849038049]
 visible = false
 offset_left = 728.0
 offset_top = -337.0
@@ -97,13 +97,13 @@ offset_right = 2776.0
 offset_bottom = 1711.0
 texture = ExtResource("2_fdqho")
 
-[node name="Custom Balloon" type="TextureRect" parent="."]
+[node name="Custom Balloon" type="TextureRect" parent="." unique_id=944312647]
 offset_top = 19.5
 offset_right = 1920.0
 offset_bottom = 1099.5
 texture = ExtResource("28_ije1k")
 
-[node name="Balloon" type="Control" parent="."]
+[node name="Balloon" type="Control" parent="." unique_id=383310806]
 unique_name_in_owner = true
 layout_mode = 3
 anchors_preset = 15
@@ -113,7 +113,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("29_ngpxn")
 
-[node name="CharacterLabel" type="RichTextLabel" parent="Balloon"]
+[node name="CharacterLabel" type="RichTextLabel" parent="Balloon" unique_id=70717945]
 unique_name_in_owner = true
 modulate = Color(1, 1, 1, 0.501961)
 layout_mode = 0
@@ -132,7 +132,7 @@ fit_content = true
 scroll_active = false
 horizontal_alignment = 1
 
-[node name="DialogueLabel" parent="Balloon" instance=ExtResource("31_dqamj")]
+[node name="DialogueLabel" parent="Balloon" unique_id=1673691218 instance=ExtResource("31_dqamj")]
 unique_name_in_owner = true
 layout_mode = 0
 anchors_preset = 0
@@ -148,7 +148,7 @@ theme_override_fonts/normal_font = ExtResource("30_50dqp")
 theme_override_font_sizes/normal_font_size = 40
 text = "Dialogue..."
 
-[node name="ResponsesMenu" type="VBoxContainer" parent="Balloon" node_paths=PackedStringArray("response_template")]
+[node name="ResponsesMenu" type="VBoxContainer" parent="Balloon" unique_id=1383511949 node_paths=PackedStringArray("response_template")]
 unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = 8
@@ -169,6 +169,6 @@ alignment = 1
 script = ExtResource("33_quvyn")
 response_template = NodePath("ResponseExample")
 
-[node name="ResponseExample" type="Button" parent="Balloon/ResponsesMenu"]
+[node name="ResponseExample" type="Button" parent="Balloon/ResponsesMenu" unique_id=990533771]
 layout_mode = 2
 text = "Response example"

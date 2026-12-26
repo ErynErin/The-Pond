@@ -1,4 +1,4 @@
-[gd_scene load_steps=102 format=3 uid="uid://1be8fa1titwi"]
+[gd_scene format=3 uid="uid://1be8fa1titwi"]
 
 [ext_resource type="Shader" uid="uid://bf1cwsybxhvey" path="res://scenes/Moving BG NPCs/blur.gdshader" id="1_2ni0c"]
 [ext_resource type="Texture2D" uid="uid://ds2c8fg4lbs7q" path="res://assets/Moving Bg NPCs/1st phase/1st phase goldfish/goldfish0000.png" id="1_5id3g"]
@@ -254,7 +254,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("49_nkeur")
 }],
-"loop": true,
+"loop": 1,
 "name": &"1_goldfish",
 "speed": 8.0
 }, {
@@ -406,12 +406,12 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("98_3js4v")
 }],
-"loop": true,
+"loop": 1,
 "name": &"2_goldfish",
 "speed": 8.0
 }]
 
-[node name="Goldfish" type="AnimatedSprite2D"]
+[node name="Goldfish" type="AnimatedSprite2D" unique_id=1363370288]
 material = SubResource("ShaderMaterial_48x5s")
 sprite_frames = SubResource("SpriteFrames_eopni")
 animation = &"1_goldfish"

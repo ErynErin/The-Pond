@@ -1,4 +1,4 @@
-[gd_scene load_steps=223 format=3 uid="uid://ca5h26hc7p7b0"]
+[gd_scene format=3 uid="uid://ca5h26hc7p7b0"]
 
 [ext_resource type="Texture2D" uid="uid://dglal1ggfmd5a" path="res://assets/Characters/Kingstar/ATTACKS/Attack100/Attack100_0000.png" id="1_qyqpj"]
 [ext_resource type="Script" uid="uid://ir21uqpbkx3x" path="res://scripts/boss_1.gd" id="1_wom53"]
@@ -264,7 +264,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("15_fr28a")
 }],
-"loop": false,
+"loop": 0,
 "name": &"attack_100",
 "speed": 14.0
 }, {
@@ -314,7 +314,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("30_qiucr")
 }],
-"loop": false,
+"loop": 0,
 "name": &"attack_75",
 "speed": 14.0
 }, {
@@ -340,7 +340,7 @@ animations = [{
 "duration": 3.0,
 "texture": ExtResource("37_kfpoq")
 }],
-"loop": false,
+"loop": 0,
 "name": &"charge_100",
 "speed": 10.0
 }, {
@@ -366,7 +366,7 @@ animations = [{
 "duration": 3.0,
 "texture": ExtResource("44_bhvf4")
 }],
-"loop": false,
+"loop": 0,
 "name": &"charge_25",
 "speed": 10.0
 }, {
@@ -392,7 +392,7 @@ animations = [{
 "duration": 3.0,
 "texture": ExtResource("51_nhjyf")
 }],
-"loop": false,
+"loop": 0,
 "name": &"charge_50",
 "speed": 10.0
 }, {
@@ -418,7 +418,7 @@ animations = [{
 "duration": 3.0,
 "texture": ExtResource("58_eykqo")
 }],
-"loop": false,
+"loop": 0,
 "name": &"charge_75",
 "speed": 10.0
 }, {
@@ -426,7 +426,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("60_wom53")
 }],
-"loop": false,
+"loop": 0,
 "name": &"dash_100",
 "speed": 2.0
 }, {
@@ -434,7 +434,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("59_kd7kd")
 }],
-"loop": false,
+"loop": 0,
 "name": &"dash_25",
 "speed": 2.0
 }, {
@@ -442,7 +442,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("62_vboeu")
 }],
-"loop": false,
+"loop": 0,
 "name": &"dash_50",
 "speed": 2.0
 }, {
@@ -450,7 +450,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("63_ijpti")
 }],
-"loop": false,
+"loop": 0,
 "name": &"dash_75",
 "speed": 2.0
 }, {
@@ -476,7 +476,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("66_ek6dw")
 }],
-"loop": false,
+"loop": 0,
 "name": &"death",
 "speed": 10.0
 }, {
@@ -559,7 +559,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("92_xr1lc")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idle_100",
 "speed": 10.0
 }, {
@@ -642,7 +642,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("118_iy8vm")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idle_25",
 "speed": 10.0
 }, {
@@ -725,7 +725,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("144_te4hc")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idle_50",
 "speed": 10.0
 }, {
@@ -808,7 +808,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("170_3l55k")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idle_75",
 "speed": 10.0
 }, {
@@ -861,7 +861,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("186_8illi")
 }],
-"loop": true,
+"loop": 1,
 "name": &"walk_100",
 "speed": 10.0
 }, {
@@ -914,7 +914,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("202_x14g0")
 }],
-"loop": true,
+"loop": 1,
 "name": &"walk_75",
 "speed": 10.0
 }]
@@ -1006,25 +1006,25 @@ corner_radius_top_right = 30
 corner_radius_bottom_right = 30
 corner_radius_bottom_left = 30
 
-[node name="Kingstar" type="CharacterBody2D"]
+[node name="Kingstar" type="CharacterBody2D" unique_id=1668939855]
 collision_layer = 2
 collision_mask = 2
 script = ExtResource("1_wom53")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1913672648]
 position = Vector2(-18, 109)
 shape = SubResource("RectangleShape2D_qyqpj")
 
-[node name="Node2D" type="Node2D" parent="."]
+[node name="Node2D" type="Node2D" parent="." unique_id=1166136302]
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Node2D"]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Node2D" unique_id=1025202529]
 sprite_frames = SubResource("SpriteFrames_85j45")
 animation = &"attack_75"
 autoplay = "idle_100"
 frame = 14
 frame_progress = 1.0
 
-[node name="HurtBox" type="Area2D" parent="Node2D"]
+[node name="HurtBox" type="Area2D" parent="Node2D" unique_id=1587262620]
 position = Vector2(44, -1)
 scale = Vector2(0.2, 0.2)
 collision_layer = 32
@@ -1033,11 +1033,11 @@ monitoring = false
 monitorable = false
 script = ExtResource("203_sb23d")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/HurtBox"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/HurtBox" unique_id=302332726]
 position = Vector2(-370, 535)
 shape = SubResource("CapsuleShape2D_yksyv")
 
-[node name="HitBox" type="Area2D" parent="Node2D"]
+[node name="HitBox" type="Area2D" parent="Node2D" unique_id=1459286014]
 collision_layer = 16
 collision_mask = 8
 monitoring = false
@@ -1045,22 +1045,20 @@ monitorable = false
 script = ExtResource("204_yksyv")
 metadata/_custom_type_script = "uid://cfdlbfbudy12s"
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/HitBox"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Node2D/HitBox" unique_id=574892585]
 position = Vector2(-260, 121)
 shape = SubResource("RectangleShape2D_wom53")
 disabled = true
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_2pets")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1785714159]
+libraries/ = SubResource("AnimationLibrary_2pets")
 
-[node name="Timer" type="Timer" parent="."]
+[node name="Timer" type="Timer" parent="." unique_id=449789563]
 
-[node name="CanvasLayer" type="CanvasLayer" parent="."]
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2082805927]
 visible = false
 
-[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer" unique_id=1643557420]
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
@@ -1071,38 +1069,38 @@ offset_bottom = 182.0
 grow_horizontal = 2
 theme_override_constants/separation = 30
 
-[node name="Label" type="Label" parent="CanvasLayer/VBoxContainer"]
+[node name="Label" type="Label" parent="CanvasLayer/VBoxContainer" unique_id=1341731689]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("209_kmcfq")
 theme_override_font_sizes/font_size = 60
 text = "Ironclaw Dominus"
 horizontal_alignment = 1
 
-[node name="ProgressBar" type="ProgressBar" parent="CanvasLayer/VBoxContainer"]
+[node name="ProgressBar" type="ProgressBar" parent="CanvasLayer/VBoxContainer" unique_id=2038177450]
 layout_mode = 2
 theme_override_font_sizes/font_size = 40
 theme_override_styles/background = SubResource("StyleBoxFlat_kmcfq")
 theme_override_styles/fill = SubResource("StyleBoxFlat_yo1hq")
 value = 50.0
 
-[node name="Audio_AttackSFX" type="AudioStreamPlayer" parent="."]
+[node name="Audio_AttackSFX" type="AudioStreamPlayer" parent="." unique_id=1354099381]
 stream = ExtResource("210_yo1hq")
 volume_db = -20.0
 bus = &"SFX"
 
-[node name="Audio_HighHealth" type="AudioStreamPlayer" parent="."]
+[node name="Audio_HighHealth" type="AudioStreamPlayer" parent="." unique_id=2036563781]
 stream = ExtResource("211_c11jh")
 volume_db = -15.0
 bus = &"Background Music"
 parameters/looping = true
 
-[node name="Audio_LowHealth" type="AudioStreamPlayer" parent="."]
+[node name="Audio_LowHealth" type="AudioStreamPlayer" parent="." unique_id=248391608]
 stream = ExtResource("212_0pmju")
 volume_db = -15.0
 bus = &"Background Music"
 parameters/looping = true
 
-[node name="Label" type="Label" parent="."]
+[node name="Label" type="Label" parent="." unique_id=194201470]
 visible = false
 offset_left = -142.0
 offset_top = 5.0

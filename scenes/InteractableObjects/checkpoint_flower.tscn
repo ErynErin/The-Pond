@@ -1,4 +1,4 @@
-[gd_scene load_steps=85 format=3 uid="uid://cg4hf3ye5wijf"]
+[gd_scene format=3 uid="uid://cg4hf3ye5wijf"]
 
 [ext_resource type="Texture2D" uid="uid://dexpre2rteem4" path="res://assets/CHECKPOINT/cp p1/bud1.png" id="1_13w8k"]
 [ext_resource type="Texture2D" uid="uid://16n4y33wal0v" path="res://assets/CHECKPOINT/cp p1/bud2.png" id="2_1mn1w"]
@@ -128,7 +128,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("14_5te5m")
 }],
-"loop": false,
+"loop": 0,
 "name": &"bud_1",
 "speed": 15.0
 }, {
@@ -202,7 +202,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("36_pc1tm")
 }],
-"loop": false,
+"loop": 0,
 "name": &"bud_2",
 "speed": 12.0
 }, {
@@ -336,7 +336,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("79_ahn7h")
 }],
-"loop": false,
+"loop": 0,
 "name": &"bud_3",
 "speed": 15.0
 }, {
@@ -344,7 +344,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("37_cctit")
 }],
-"loop": false,
+"loop": 0,
 "name": &"closed_1",
 "speed": 15.0
 }, {
@@ -352,7 +352,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("15_pb4o8")
 }],
-"loop": false,
+"loop": 0,
 "name": &"closed_2",
 "speed": 15.0
 }, {
@@ -360,7 +360,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("37_jshcr")
 }],
-"loop": false,
+"loop": 0,
 "name": &"closed_3",
 "speed": 15.0
 }, {
@@ -368,7 +368,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("38_f4vit")
 }],
-"loop": true,
+"loop": 1,
 "name": &"opened_1",
 "speed": 15.0
 }, {
@@ -376,7 +376,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("36_pc1tm")
 }],
-"loop": true,
+"loop": 1,
 "name": &"opened_2",
 "speed": 15.0
 }, {
@@ -384,7 +384,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("79_ahn7h")
 }],
-"loop": true,
+"loop": 1,
 "name": &"opened_3",
 "speed": 15.0
 }]
@@ -392,14 +392,14 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ct7lq"]
 size = Vector2(97, 812)
 
-[node name="CheckpointFlower" type="AnimatedSprite2D"]
+[node name="CheckpointFlower" type="AnimatedSprite2D" unique_id=1944371582]
 sprite_frames = SubResource("SpriteFrames_5hycy")
 animation = &"closed_3"
 script = ExtResource("82_ct7lq")
 
-[node name="Area2D" type="Area2D" parent="."]
+[node name="Area2D" type="Area2D" parent="." unique_id=288964153]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1934846731]
 position = Vector2(0.5, -280)
 shape = SubResource("RectangleShape2D_ct7lq")
 

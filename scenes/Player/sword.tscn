@@ -1,4 +1,4 @@
-[gd_scene load_steps=16 format=3 uid="uid://bb6ksj6c85ixy"]
+[gd_scene format=3 uid="uid://bb6ksj6c85ixy"]
 
 [ext_resource type="Texture2D" uid="uid://cwhjloth0cx81" path="res://assets/3rd stage mc/weapon attack/weapon attack0000.png" id="1_8fp6h"]
 [ext_resource type="Script" uid="uid://co4kp14imyf36" path="res://scripts/sword.gd" id="1_s4ec8"]
@@ -38,7 +38,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("1_8fp6h")
 }],
-"loop": false,
+"loop": 0,
 "name": &"attack",
 "speed": 17.0
 }, {
@@ -46,7 +46,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("1_8fp6h")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idle",
 "speed": 5.0
 }]
@@ -189,35 +189,33 @@ _data = {
 &"attack": SubResource("Animation_n355p")
 }
 
-[node name="Sword" type="Node2D"]
+[node name="Sword" type="Node2D" unique_id=2129165226]
 script = ExtResource("1_s4ec8")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1539447396]
 sprite_frames = SubResource("SpriteFrames_7tb62")
 animation = &"attack"
 autoplay = "idle"
 offset = Vector2(22, -32)
 
-[node name="HitBox" type="Area2D" parent="."]
+[node name="HitBox" type="Area2D" parent="." unique_id=376489093]
 position = Vector2(-6.78502, 71.6866)
 rotation = 0.261799
 collision_layer = 4
 collision_mask = 32
 script = ExtResource("2_n355p")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox" unique_id=1133165388]
 position = Vector2(128.983, -197.81)
 rotation = 0.0890118
 scale = Vector2(1.2, 1.2)
 shape = SubResource("CapsuleShape2D_s4ec8")
 disabled = true
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_k5whp")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=991121999]
+libraries/ = SubResource("AnimationLibrary_k5whp")
 
-[node name="SwordAudio" type="AudioStreamPlayer" parent="."]
+[node name="SwordAudio" type="AudioStreamPlayer" parent="." unique_id=1846787828]
 stream = ExtResource("10_mrmrw")
 bus = &"SFX"
 

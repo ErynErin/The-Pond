@@ -1,4 +1,4 @@
-[gd_scene load_steps=102 format=3 uid="uid://crkd6q3pebrrc"]
+[gd_scene format=3 uid="uid://crkd6q3pebrrc"]
 
 [ext_resource type="Shader" uid="uid://bf1cwsybxhvey" path="res://scenes/Moving BG NPCs/blur.gdshader" id="1_qcjxe"]
 [ext_resource type="Texture2D" uid="uid://dj8ffsh844ml2" path="res://assets/Moving Bg NPCs/1st phase/1st phase fish 3/fish 30000.png" id="1_yykq4"]
@@ -254,7 +254,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("49_ce1v8")
 }],
-"loop": true,
+"loop": 1,
 "name": &"1_fish",
 "speed": 8.0
 }, {
@@ -406,12 +406,12 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("98_jv4o2")
 }],
-"loop": true,
+"loop": 1,
 "name": &"2_fish",
 "speed": 8.0
 }]
 
-[node name="Fish" type="AnimatedSprite2D"]
+[node name="Fish" type="AnimatedSprite2D" unique_id=1125533372]
 material = SubResource("ShaderMaterial_yccdf")
 sprite_frames = SubResource("SpriteFrames_1jbt7")
 animation = &"1_fish"

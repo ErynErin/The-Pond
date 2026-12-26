@@ -1,4 +1,4 @@
-[gd_scene load_steps=10 format=3 uid="uid://bd2nsvjgw1m62"]
+[gd_scene format=3 uid="uid://bd2nsvjgw1m62"]
 
 [ext_resource type="Script" uid="uid://btnsikdcskl0m" path="res://scenes/Trash Flood/trash_flood.gd" id="1_8iwxg"]
 [ext_resource type="PackedScene" uid="uid://bqfbvucv803b8" path="res://scenes/Trash Flood/bottle_cap.tscn" id="2_bbnbr"]
@@ -44,26 +44,24 @@ _data = {
 &"start": SubResource("Animation_bbnbr")
 }
 
-[node name="Trash Flood" type="Node2D"]
+[node name="Trash Flood" type="Node2D" unique_id=923780674]
 script = ExtResource("1_8iwxg")
 trash_scenes = Array[PackedScene]([ExtResource("2_bbnbr"), ExtResource("3_k6m21"), ExtResource("4_wj7ko"), ExtResource("5_qrken"), ExtResource("6_xsgee")])
 
-[node name="CanvasLayer" type="CanvasLayer" parent="."]
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=579742629]
 
-[node name="ColorRect" type="ColorRect" parent="CanvasLayer"]
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1991378747]
 offset_right = 1925.0
 offset_bottom = 1091.0
 color = Color(1, 0, 0, 0)
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_wj7ko")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1304567404]
+libraries/ = SubResource("AnimationLibrary_wj7ko")
 
-[node name="FloodTimer" type="Timer" parent="."]
+[node name="FloodTimer" type="Timer" parent="." unique_id=2082802516]
 wait_time = 4.0
 
-[node name="SpawnTimer" type="Timer" parent="."]
+[node name="SpawnTimer" type="Timer" parent="." unique_id=752890118]
 
 [connection signal="timeout" from="FloodTimer" to="." method="_on_flood_timer_timeout"]
 [connection signal="timeout" from="SpawnTimer" to="." method="_on_spawn_timer_timeout"]

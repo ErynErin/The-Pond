@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://dho8wup1483a6"]
+[gd_scene format=3 uid="uid://dho8wup1483a6"]
 
 [ext_resource type="Script" uid="uid://brcmn31biwd2u" path="res://scenes/Platforms/jump_pad.gd" id="1_qlgts"]
 
@@ -69,29 +69,27 @@ _data = {
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8cdj8"]
 size = Vector2(278, 37)
 
-[node name="JumpPad" type="Node2D"]
+[node name="JumpPad" type="Node2D" unique_id=2085561098]
 script = ExtResource("1_qlgts")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1624755124]
 texture = SubResource("CompressedTexture2D_o5t4e")
 region_enabled = true
 region_rect = Rect2(53.167965, 218.02292, 298.66312, 106.79843)
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D"]
-libraries = {
-&"": SubResource("AnimationLibrary_8cdj8")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="Sprite2D" unique_id=228282632]
+libraries/ = SubResource("AnimationLibrary_8cdj8")
 speed_scale = 1.5
 
-[node name="StaticBody2D" type="StaticBody2D" parent="."]
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=945012482]
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D"]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=37838137]
 polygon = PackedVector2Array(-139, -10, -124, -21, -103, -29, -62, -30, -35, -35, 20, -41, 98, -35, 129, -32, 139, -25, 141, -3, 124, -1, 8, -1, 11, 49, -28, 49, -30, 2, -141, -2)
 one_way_collision = true
 
-[node name="Area2D" type="Area2D" parent="."]
+[node name="Area2D" type="Area2D" parent="." unique_id=1446267205]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1341752617]
 position = Vector2(0, -27.5)
 shape = SubResource("RectangleShape2D_8cdj8")
 

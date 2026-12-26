@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=3 uid="uid://bk7s314sdlkvy"]
+[gd_scene format=3 uid="uid://bk7s314sdlkvy"]
 
 [ext_resource type="Script" uid="uid://bsuo5draq2jgd" path="res://balloons/balloon.gd" id="1_ivs7a"]
 [ext_resource type="Texture2D" uid="uid://dt2obvvo2q08g" path="res://assets/GUI/Dialogue Boxes/fishdb.PNG" id="13_sotek"]
@@ -8,11 +8,11 @@
 [ext_resource type="Theme" uid="uid://c72lgfdpdpscu" path="res://assets/Themes/dialogue_button_theme.tres" id="17_fmdgx"]
 [ext_resource type="Script" uid="uid://bb52rsfwhkxbn" path="res://addons/dialogue_manager/dialogue_responses_menu.gd" id="18_6a3wp"]
 
-[node name="BossBalloon" type="CanvasLayer"]
+[node name="BossBalloon" type="CanvasLayer" unique_id=3341456]
 layer = 100
 script = ExtResource("1_ivs7a")
 
-[node name="Custom Balloon" type="TextureRect" parent="."]
+[node name="Custom Balloon" type="TextureRect" parent="." unique_id=566350958]
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
@@ -27,7 +27,7 @@ grow_vertical = 2
 scale = Vector2(0.755, 0.755)
 texture = ExtResource("13_sotek")
 
-[node name="Balloon" type="Control" parent="."]
+[node name="Balloon" type="Control" parent="." unique_id=775857993]
 unique_name_in_owner = true
 layout_mode = 3
 anchors_preset = 15
@@ -42,7 +42,7 @@ grow_vertical = 2
 scale = Vector2(0.755, 0.755)
 theme = ExtResource("14_dyxut")
 
-[node name="CharacterLabel" type="RichTextLabel" parent="Balloon"]
+[node name="CharacterLabel" type="RichTextLabel" parent="Balloon" unique_id=1019888110]
 unique_name_in_owner = true
 modulate = Color(1, 1, 1, 0.501961)
 layout_mode = 0
@@ -61,7 +61,7 @@ fit_content = true
 scroll_active = false
 horizontal_alignment = 1
 
-[node name="DialogueLabel" parent="Balloon" instance=ExtResource("16_qyaqu")]
+[node name="DialogueLabel" parent="Balloon" unique_id=1319750413 instance=ExtResource("16_qyaqu")]
 unique_name_in_owner = true
 layout_mode = 0
 anchors_preset = 0
@@ -77,7 +77,7 @@ theme_override_fonts/normal_font = ExtResource("15_3l04g")
 theme_override_font_sizes/normal_font_size = 40
 text = "Dialogue..."
 
-[node name="ResponsesMenu" type="VBoxContainer" parent="Balloon" node_paths=PackedStringArray("response_template")]
+[node name="ResponsesMenu" type="VBoxContainer" parent="Balloon" unique_id=1684052928 node_paths=PackedStringArray("response_template")]
 unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = 8
@@ -98,6 +98,6 @@ alignment = 1
 script = ExtResource("18_6a3wp")
 response_template = NodePath("ResponseExample")
 
-[node name="ResponseExample" type="Button" parent="Balloon/ResponsesMenu"]
+[node name="ResponseExample" type="Button" parent="Balloon/ResponsesMenu" unique_id=32278158]
 layout_mode = 2
 text = "Response example"

@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://xwmx5lh25son"]
+[gd_scene format=3 uid="uid://xwmx5lh25son"]
 
 [ext_resource type="Script" uid="uid://s1dj1w4lvbrm" path="res://scripts/loading_scene.gd" id="1_akoac"]
 [ext_resource type="Texture2D" uid="uid://3yhk5ufsn5ut" path="res://assets/BG/UI LAYOUTS.png" id="2_yu65x"]
@@ -18,7 +18,7 @@ corner_radius_top_right = 30
 corner_radius_bottom_right = 30
 corner_radius_bottom_left = 30
 
-[node name="Loading Scene" type="Control"]
+[node name="Loading Scene" type="Control" unique_id=1882666645]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -28,14 +28,14 @@ grow_vertical = 2
 mouse_default_cursor_shape = 5
 script = ExtResource("1_akoac")
 
-[node name="BG" type="TextureRect" parent="."]
+[node name="BG" type="TextureRect" parent="." unique_id=2084771323]
 layout_mode = 0
 offset_right = 1280.0
 offset_bottom = 720.0
 scale = Vector2(1.5, 1.5)
 texture = ExtResource("2_yu65x")
 
-[node name="Overlay" type="ColorRect" parent="."]
+[node name="Overlay" type="ColorRect" parent="." unique_id=1684593516]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -44,7 +44,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0.113725, 0.113725, 0.113725, 0.505882)
 
-[node name="Overlay2" type="ColorRect" parent="."]
+[node name="Overlay2" type="ColorRect" parent="." unique_id=1784006177]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -53,7 +53,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 1)
 
-[node name="progress_num" type="Label" parent="."]
+[node name="progress_num" type="Label" parent="." unique_id=1994597597]
 layout_mode = 0
 offset_left = 1160.0
 offset_top = 830.0
@@ -63,7 +63,7 @@ theme_override_font_sizes/font_size = 30
 text = "100%"
 horizontal_alignment = 2
 
-[node name="loading" type="Label" parent="."]
+[node name="loading" type="Label" parent="." unique_id=233852566]
 layout_mode = 0
 offset_left = 644.0
 offset_top = 830.0
@@ -72,7 +72,7 @@ offset_bottom = 872.0
 theme_override_font_sizes/font_size = 30
 text = "Loading..."
 
-[node name="progress_bar" type="ProgressBar" parent="."]
+[node name="progress_bar" type="ProgressBar" parent="." unique_id=125851852]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -90,11 +90,11 @@ theme_override_styles/fill = SubResource("StyleBoxFlat_sbjgy")
 value = 50.0
 show_percentage = false
 
-[node name="Ted Siblings" parent="." instance=ExtResource("3_sbjgy")]
+[node name="Ted Siblings" parent="." unique_id=1705263349 instance=ExtResource("3_sbjgy")]
 position = Vector2(942, 471)
 scale = Vector2(0.2, 0.2)
 
-[node name="Timer" type="Timer" parent="."]
+[node name="Timer" type="Timer" parent="." unique_id=1975098809]
 wait_time = 0.4
 autostart = true
 

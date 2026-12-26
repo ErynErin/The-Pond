@@ -1,4 +1,4 @@
-[gd_scene load_steps=10 format=3 uid="uid://cm3hhu0puqy85"]
+[gd_scene format=3 uid="uid://cm3hhu0puqy85"]
 
 [ext_resource type="PackedScene" uid="uid://tg2fgqghhh5c" path="res://scenes/Characters/boss_2.tscn" id="1_8uvjh"]
 [ext_resource type="FontFile" uid="uid://chvpvepqarnv6" path="res://assets/Fonts/Tedtadpole-Regular.ttf" id="2_5o4qr"]
@@ -85,19 +85,17 @@ size = Vector2(30.75, 1079)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_cpfr1"]
 size = Vector2(1915.38, 28)
 
-[node name="Boss2 Scene" type="Node2D"]
+[node name="Boss2 Scene" type="Node2D" unique_id=1488208395]
 
-[node name="Scornus" parent="." instance=ExtResource("1_8uvjh")]
+[node name="Scornus" parent="." unique_id=171973577 instance=ExtResource("1_8uvjh")]
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_cpfr1")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=508558999]
+libraries/ = SubResource("AnimationLibrary_cpfr1")
 
-[node name="CanvasLayer" type="CanvasLayer" parent="."]
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=748893144]
 visible = false
 
-[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer" unique_id=869378825]
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
@@ -108,35 +106,35 @@ offset_bottom = 182.0
 grow_horizontal = 2
 theme_override_constants/separation = 30
 
-[node name="Label" type="Label" parent="CanvasLayer/VBoxContainer"]
+[node name="Label" type="Label" parent="CanvasLayer/VBoxContainer" unique_id=706613027]
 layout_mode = 2
 theme_override_fonts/font = ExtResource("2_5o4qr")
 theme_override_font_sizes/font_size = 60
 text = "Voltaire"
 horizontal_alignment = 1
 
-[node name="ProgressBar" type="ProgressBar" parent="CanvasLayer/VBoxContainer"]
+[node name="ProgressBar" type="ProgressBar" parent="CanvasLayer/VBoxContainer" unique_id=598416891]
 layout_mode = 2
 theme_override_font_sizes/font_size = 40
 theme_override_styles/background = SubResource("StyleBoxFlat_cpfr1")
 theme_override_styles/fill = SubResource("StyleBoxFlat_q2wrh")
 value = 50.0
 
-[node name="StaticBody2D" type="StaticBody2D" parent="."]
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=66862445]
 collision_layer = 3
 collision_mask = 3
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=2057275196]
 position = Vector2(-750, 95.5)
 shape = SubResource("RectangleShape2D_5o4qr")
 disabled = true
 
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D"]
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=1340090753]
 position = Vector2(750, 95.5)
 shape = SubResource("RectangleShape2D_5o4qr")
 disabled = true
 
-[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D"]
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="StaticBody2D" unique_id=1842352788]
 position = Vector2(4.3125, -430)
 shape = SubResource("RectangleShape2D_cpfr1")
 disabled = true

@@ -1,14 +1,14 @@
-[gd_scene load_steps=3 format=3 uid="uid://b7v31n5kjltlr"]
+[gd_scene format=3 uid="uid://b7v31n5kjltlr"]
 
 [ext_resource type="Script" uid="uid://b858sb54aewim" path="res://scripts/change_scene.gd" id="1_r7edm"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_jr5ap"]
 radius = 127.016
 
-[node name="ChangeScene" type="Area2D"]
+[node name="ChangeScene" type="Area2D" unique_id=2017985545]
 script = ExtResource("1_r7edm")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1586743556]
 shape = SubResource("CircleShape2D_jr5ap")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

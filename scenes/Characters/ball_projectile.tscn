@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://bal61yb66wts5"]
+[gd_scene format=3 uid="uid://bal61yb66wts5"]
 
 [ext_resource type="Texture2D" uid="uid://bfr2iaaugw1yw" path="res://assets/Characters/Squid/PROJECTILES/Projectile2.png" id="1_kj585"]
 [ext_resource type="Script" uid="uid://7s74p3hrob8e" path="res://scenes/Characters/ball_projectile.gd" id="1_l6ve7"]
@@ -7,23 +7,23 @@
 [sub_resource type="CircleShape2D" id="CircleShape2D_1jjc2"]
 radius = 68.0074
 
-[node name="Ball Projectile" type="CharacterBody2D"]
+[node name="Ball Projectile" type="CharacterBody2D" unique_id=701802732]
 collision_layer = 0
 collision_mask = 0
 script = ExtResource("1_l6ve7")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1413865193]
 scale = Vector2(0.5, 0.5)
 texture = ExtResource("1_kj585")
 
-[node name="HitBox" type="Area2D" parent="."]
+[node name="HitBox" type="Area2D" parent="." unique_id=479563188]
 collision_layer = 16
 collision_mask = 8
 script = ExtResource("2_l6ve7")
 metadata/_custom_type_script = "uid://cfdlbfbudy12s"
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox" unique_id=770457372]
 shape = SubResource("CircleShape2D_1jjc2")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=530841275]
 shape = SubResource("CircleShape2D_1jjc2")

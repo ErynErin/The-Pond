@@ -1,4 +1,4 @@
-[gd_scene load_steps=15 format=4 uid="uid://lagbgp4s3d0j"]
+[gd_scene format=4 uid="uid://lagbgp4s3d0j"]
 
 [ext_resource type="Script" uid="uid://bsuo5draq2jgd" path="res://balloons/balloon.gd" id="1_fh87q"]
 [ext_resource type="Texture2D" uid="uid://bucdfyfhipr3t" path="res://assets/3rd stage mc/3rd idle/3rd idle0000.png" id="2_fh87q"]
@@ -75,6 +75,15 @@ data = PackedByteArray("AAEAAAANAIAAAwBQT1MvMlp2c8sAAAFYAAAAYGNtYXC/5SjPAAACwAAA
 font_name = "Tedtadpole"
 style_name = "Regular"
 msdf_pixel_range = 8
+cache/0/variation_coordinates = {}
+cache/0/face_index = 0
+cache/0/embolden = 0.0
+cache/0/transform = Transform2D(1, 0, 0, 1, 0, 0)
+cache/0/spacing_top = 0
+cache/0/spacing_bottom = 0
+cache/0/spacing_space = 0
+cache/0/spacing_glyph = 0
+cache/0/baseline_offset = 0.0
 cache/0/16/0/ascent = 12.0
 cache/0/16/0/descent = 3.0
 cache/0/16/0/underline_position = 1.59375
@@ -585,24 +594,24 @@ cache/0/70/0/glyphs/42/size = Vector2(28, 42)
 cache/0/70/0/glyphs/42/uv_rect = Rect2(162, 1, 28, 42)
 cache/0/70/0/glyphs/42/texture_idx = 0
 
-[node name="SystemBalloon" type="CanvasLayer"]
+[node name="SystemBalloon" type="CanvasLayer" unique_id=1909485187]
 layer = 100
 script = ExtResource("1_fh87q")
 
-[node name="Ted" type="TextureRect" parent="."]
+[node name="Ted" type="TextureRect" parent="." unique_id=2001295113]
 offset_left = -858.0
 offset_top = 163.0
 offset_right = 1702.0
 offset_bottom = 1603.0
 texture = ExtResource("2_fh87q")
 
-[node name="Custom Balloon" type="TextureRect" parent="."]
+[node name="Custom Balloon" type="TextureRect" parent="." unique_id=396799122]
 offset_top = 19.5
 offset_right = 1920.0
 offset_bottom = 1099.5
 texture = ExtResource("3_bftx8")
 
-[node name="Balloon" type="Control" parent="."]
+[node name="Balloon" type="Control" parent="." unique_id=954658912]
 unique_name_in_owner = true
 layout_mode = 3
 anchors_preset = 15
@@ -612,7 +621,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("4_pclhk")
 
-[node name="CharacterLabel" type="RichTextLabel" parent="Balloon"]
+[node name="CharacterLabel" type="RichTextLabel" parent="Balloon" unique_id=169438710]
 unique_name_in_owner = true
 modulate = Color(1, 1, 1, 0.501961)
 layout_mode = 0
@@ -629,7 +638,7 @@ text = "Ted"
 fit_content = true
 scroll_active = false
 
-[node name="DialogueLabel" parent="Balloon" instance=ExtResource("5_0ylk5")]
+[node name="DialogueLabel" parent="Balloon" unique_id=1967499756 instance=ExtResource("5_0ylk5")]
 unique_name_in_owner = true
 layout_mode = 0
 anchors_preset = 0
@@ -644,7 +653,7 @@ theme_override_colors/default_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/normal_font_size = 40
 text = "Dialogue..."
 
-[node name="ResponsesMenu" type="VBoxContainer" parent="Balloon" node_paths=PackedStringArray("response_template")]
+[node name="ResponsesMenu" type="VBoxContainer" parent="Balloon" unique_id=1337039116 node_paths=PackedStringArray("response_template")]
 unique_name_in_owner = true
 layout_mode = 1
 anchors_preset = 8
@@ -664,7 +673,7 @@ alignment = 1
 script = ExtResource("6_rach6")
 response_template = NodePath("ResponseExample")
 
-[node name="ResponseExample" type="Button" parent="Balloon/ResponsesMenu"]
+[node name="ResponseExample" type="Button" parent="Balloon/ResponsesMenu" unique_id=1641224617]
 layout_mode = 2
 text = "Response example"
 

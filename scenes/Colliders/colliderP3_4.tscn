@@ -1,12 +1,12 @@
-[gd_scene load_steps=2 format=3 uid="uid://barjrf2nutqfi"]
+[gd_scene format=3 uid="uid://barjrf2nutqfi"]
 
 [ext_resource type="Texture2D" uid="uid://3dwrwcrgbqwo" path="res://assets/Colliders/P3/wu uh o bo uh non c.png" id="1_qcqlq"]
 
-[node name="StaticBody2D" type="StaticBody2D"]
+[node name="StaticBody2D" type="StaticBody2D" unique_id=814930648]
 collision_layer = 3
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=653307803]
 texture = ExtResource("1_qcqlq")
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1345180083]
 polygon = PackedVector2Array(-398, 174, -345, 174, -275, 166, -163, 162, 37, 165, 118, 196, 167, 190, 230, 162, 282, 164, 373, 223, 437, 223, 449, 266, 443, 309, 382, 310, 349, 364, 335, 372, 207, 384, 150, 354, 117, 355, 70, 378, 16, 388, -55, 398, -102, 393, -157, 385, -208, 373, -257, 353, -312, 354, -386, 380, -402, 347, -408, 317, -409, 274, -407, 236, -404, 199)

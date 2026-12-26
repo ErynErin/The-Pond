@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://qvgqap54c1b1"]
+[gd_scene format=3 uid="uid://qvgqap54c1b1"]
 
 [ext_resource type="Script" uid="uid://cqoc0b47mff0a" path="res://scripts/options.gd" id="1_u46ye"]
 [ext_resource type="Texture2D" uid="uid://y38m61m6w4ax" path="res://assets/GUI/Menu Assets/settings_bg.png" id="2_2txy7"]
@@ -11,7 +11,7 @@
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2na0i"]
 
-[node name="Options" type="Control"]
+[node name="Options" type="Control" unique_id=598306074]
 process_mode = 3
 layout_mode = 3
 anchors_preset = 15
@@ -22,13 +22,13 @@ grow_vertical = 2
 theme = SubResource("Theme_m70mf")
 script = ExtResource("1_u46ye")
 
-[node name="TextureRect" type="TextureRect" parent="."]
+[node name="TextureRect" type="TextureRect" parent="." unique_id=111511738]
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
 texture = ExtResource("2_2txy7")
 
-[node name="ColorRect2" type="ColorRect" parent="."]
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=1621515650]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -37,7 +37,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 0.27451)
 
-[node name="Title" type="Label" parent="."]
+[node name="Title" type="Label" parent="." unique_id=1087798291]
 layout_mode = 0
 offset_left = 848.0
 offset_top = 349.0
@@ -50,7 +50,7 @@ theme_override_fonts/font = ExtResource("4_18ci2")
 theme_override_font_sizes/font_size = 70
 text = "OPTIONS"
 
-[node name="VBoxContainer" type="VBoxContainer" parent="."]
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1801211542]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -65,7 +65,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 40
 
-[node name="Music_Label" type="Label" parent="VBoxContainer"]
+[node name="Music_Label" type="Label" parent="VBoxContainer" unique_id=266976717]
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
@@ -74,11 +74,11 @@ theme_override_fonts/font = ExtResource("4_18ci2")
 theme_override_font_sizes/font_size = 40
 text = "Backgound Music"
 
-[node name="Music_Slider" type="HSlider" parent="VBoxContainer"]
+[node name="Music_Slider" type="HSlider" parent="VBoxContainer" unique_id=1485721918]
 layout_mode = 2
 value = 50.0
 
-[node name="SFX Label" type="Label" parent="VBoxContainer"]
+[node name="SFX Label" type="Label" parent="VBoxContainer" unique_id=1443446494]
 layout_mode = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_outline_color = Color(0.0941176, 0.0941176, 0.0941176, 1)
@@ -87,11 +87,11 @@ theme_override_fonts/font = ExtResource("4_18ci2")
 theme_override_font_sizes/font_size = 40
 text = "Sound Effects"
 
-[node name="SFX_Slider" type="HSlider" parent="VBoxContainer"]
+[node name="SFX_Slider" type="HSlider" parent="VBoxContainer" unique_id=1239795386]
 layout_mode = 2
 value = 50.0
 
-[node name="Exit" type="Button" parent="."]
+[node name="Exit" type="Button" parent="." unique_id=600737500]
 layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
@@ -111,11 +111,11 @@ theme_override_styles/pressed = SubResource("StyleBoxEmpty_2na0i")
 theme_override_styles/hover = SubResource("StyleBoxEmpty_2na0i")
 text = "X"
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1631611886]
 stream = ExtResource("3_nf7d7")
 bus = &"SFX"
 
-[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="."]
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="." unique_id=1870255255]
 stream = ExtResource("3_m70mf")
 bus = &"SFX"
 

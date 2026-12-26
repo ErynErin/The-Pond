@@ -1,12 +1,12 @@
-[gd_scene load_steps=2 format=3 uid="uid://d4g3nmpwqulma"]
+[gd_scene format=3 uid="uid://d4g3nmpwqulma"]
 
 [ext_resource type="Texture2D" uid="uid://c0bbd2dkjlsra" path="res://assets/Colliders/P3/coin c.png" id="1_h5l6e"]
 
-[node name="StaticBody2D" type="StaticBody2D"]
+[node name="StaticBody2D" type="StaticBody2D" unique_id=1544360730]
 collision_layer = 3
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1807546945]
 texture = ExtResource("1_h5l6e")
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1975491916]
 polygon = PackedVector2Array(-108, 348, -108, 360, -71, 369, -15, 372, 35, 370, 80, 359, 79, 347)

@@ -1,4 +1,4 @@
-[gd_scene load_steps=11 format=3 uid="uid://cqn1xtwbw5n5l"]
+[gd_scene format=3 uid="uid://cqn1xtwbw5n5l"]
 
 [ext_resource type="Script" uid="uid://cfmc4tyu8426k" path="res://scripts/food.gd" id="1_af40f"]
 [ext_resource type="Texture2D" uid="uid://kasu56fypftq" path="res://assets/Sprites/Food/Food_1.png" id="2_l7sva"]
@@ -18,7 +18,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("4_fdfvv")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 3.0
 }]
@@ -87,33 +87,31 @@ _data = {
 &"collect": SubResource("Animation_l7sva")
 }
 
-[node name="Food" type="Area2D"]
+[node name="Food" type="Area2D" unique_id=1523535124]
 collision_mask = 3
 script = ExtResource("1_af40f")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=746977765]
 scale = Vector2(0.665, 0.665)
 sprite_frames = SubResource("SpriteFrames_af40f")
 autoplay = "default"
 frame_progress = 0.615697
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=948866204]
 shape = SubResource("CircleShape2D_lyfrf")
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=867463639]
 stream = ExtResource("5_l7sva")
 volume_db = 4.0
 pitch_scale = 1.3
 bus = &"SFX"
 
-[node name="Area2D" type="Area2D" parent="."]
+[node name="Area2D" type="Area2D" parent="." unique_id=24035192]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=608792182]
 shape = SubResource("CircleShape2D_lyfrf")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_fdfvv")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1156210678]
+libraries/ = SubResource("AnimationLibrary_fdfvv")
 
 [connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

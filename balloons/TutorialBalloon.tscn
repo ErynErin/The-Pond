@@ -1,4 +1,4 @@
-[gd_scene load_steps=10 format=3 uid="uid://cax5ouhn2ppt4"]
+[gd_scene format=3 uid="uid://cax5ouhn2ppt4"]
 
 [ext_resource type="Script" uid="uid://bsuo5draq2jgd" path="res://balloons/balloon.gd" id="1_6dsu4"]
 [ext_resource type="Theme" uid="uid://bxycdq0lkine8" path="res://assets/Themes/balloon_theme.tres" id="2_2ycy5"]
@@ -12,17 +12,17 @@
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jj3vs"]
 
-[node name="SystemBalloon" type="CanvasLayer"]
+[node name="SystemBalloon" type="CanvasLayer" unique_id=1100997260]
 layer = 100
 script = ExtResource("1_6dsu4")
 
-[node name="Custom Balloon" type="TextureRect" parent="."]
+[node name="Custom Balloon" type="TextureRect" parent="." unique_id=1126264230]
 offset_top = 19.5
 offset_right = 1920.0
 offset_bottom = 1099.5
 texture = ExtResource("2_310f3")
 
-[node name="Balloon" type="Control" parent="."]
+[node name="Balloon" type="Control" parent="." unique_id=1787331499]
 unique_name_in_owner = true
 layout_mode = 3
 anchors_preset = 15
@@ -32,7 +32,7 @@ grow_horizontal = 2
 grow_vertical = 2
 theme = ExtResource("2_2ycy5")
 
-[node name="MarginContainer" type="MarginContainer" parent="Balloon"]
+[node name="MarginContainer" type="MarginContainer" parent="Balloon" unique_id=48186335]
 layout_mode = 1
 anchors_preset = 12
 anchor_top = 1.0
@@ -47,20 +47,20 @@ grow_vertical = 0
 theme_override_constants/margin_left = 0
 theme_override_constants/margin_top = 0
 
-[node name="PanelContainer" type="PanelContainer" parent="Balloon/MarginContainer"]
+[node name="PanelContainer" type="PanelContainer" parent="Balloon/MarginContainer" unique_id=1595568957]
 clip_children = 2
 layout_mode = 2
 mouse_filter = 1
 theme = SubResource("Theme_4emby")
 theme_override_styles/panel = SubResource("StyleBoxEmpty_jj3vs")
 
-[node name="MarginContainer" type="MarginContainer" parent="Balloon/MarginContainer/PanelContainer"]
+[node name="MarginContainer" type="MarginContainer" parent="Balloon/MarginContainer/PanelContainer" unique_id=878865553]
 layout_mode = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Balloon/MarginContainer/PanelContainer/MarginContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="Balloon/MarginContainer/PanelContainer/MarginContainer" unique_id=1909387540]
 layout_mode = 2
 
-[node name="CharacterLabel" type="RichTextLabel" parent="Balloon/MarginContainer/PanelContainer/MarginContainer/VBoxContainer"]
+[node name="CharacterLabel" type="RichTextLabel" parent="Balloon/MarginContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=323196232]
 unique_name_in_owner = true
 visible = false
 modulate = Color(1, 1, 1, 0.501961)
@@ -75,7 +75,7 @@ fit_content = true
 scroll_active = false
 horizontal_alignment = 1
 
-[node name="DialogueLabel" parent="Balloon/MarginContainer/PanelContainer/MarginContainer/VBoxContainer" instance=ExtResource("4_rd2j8")]
+[node name="DialogueLabel" parent="Balloon/MarginContainer/PanelContainer/MarginContainer/VBoxContainer" unique_id=1347492042 instance=ExtResource("4_rd2j8")]
 unique_name_in_owner = true
 layout_mode = 2
 size_flags_vertical = 3
@@ -85,7 +85,7 @@ theme_override_font_sizes/normal_font_size = 40
 text = "Dialogue..."
 horizontal_alignment = 1
 
-[node name="ResponsesMenu" type="VBoxContainer" parent="Balloon" node_paths=PackedStringArray("response_template")]
+[node name="ResponsesMenu" type="VBoxContainer" parent="Balloon" unique_id=1376037704 node_paths=PackedStringArray("response_template")]
 unique_name_in_owner = true
 modulate = Color(0.7921569, 0.7294118, 0.7921569, 1)
 layout_mode = 1
@@ -107,7 +107,7 @@ alignment = 1
 script = ExtResource("6_yjeio")
 response_template = NodePath("ResponseExample")
 
-[node name="ResponseExample" type="Button" parent="Balloon/ResponsesMenu"]
+[node name="ResponseExample" type="Button" parent="Balloon/ResponsesMenu" unique_id=1786040446]
 layout_mode = 2
 text = "Response example"
 

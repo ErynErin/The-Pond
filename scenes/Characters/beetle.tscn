@@ -1,4 +1,4 @@
-[gd_scene load_steps=35 format=3 uid="uid://c8tm1q4vcevf5"]
+[gd_scene format=3 uid="uid://c8tm1q4vcevf5"]
 
 [ext_resource type="Script" uid="uid://dln17eeeowjef" path="res://scripts/beetle.gd" id="1_k76xx"]
 [ext_resource type="Texture2D" uid="uid://crwataw8s03l8" path="res://assets/Characters/Water Beetle Tank/Walk/BeetleW_0010.png" id="2_j2l52"]
@@ -37,7 +37,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("13_emjoi")
 }],
-"loop": true,
+"loop": 1,
 "name": &"attack",
 "speed": 5.0
 }, {
@@ -54,7 +54,7 @@ animations = [{
 "duration": 3.0,
 "texture": ExtResource("12_r2iln")
 }],
-"loop": false,
+"loop": 0,
 "name": &"charge",
 "speed": 5.0
 }, {
@@ -80,7 +80,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("8_k76xx")
 }],
-"loop": true,
+"loop": 1,
 "name": &"crawl",
 "speed": 5.0
 }, {
@@ -106,7 +106,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("15_ans0d")
 }],
-"loop": true,
+"loop": 1,
 "name": &"stand",
 "speed": 5.0
 }, {
@@ -114,7 +114,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("14_qr3hx")
 }],
-"loop": true,
+"loop": 1,
 "name": &"vulnerable",
 "speed": 5.0
 }]
@@ -167,38 +167,36 @@ height = 610.0
 radius = 30.0
 height = 106.0
 
-[node name="Beetle" type="CharacterBody2D"]
+[node name="Beetle" type="CharacterBody2D" unique_id=180902962]
 collision_layer = 2
 collision_mask = 2
 script = ExtResource("1_k76xx")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1854175082]
 position = Vector2(-1, -7)
 shape = SubResource("SegmentShape2D_mhe5e")
 one_way_collision = true
 
-[node name="Pivot" type="Node2D" parent="."]
+[node name="Pivot" type="Node2D" parent="." unique_id=1975454203]
 
-[node name="Sprite2D" type="AnimatedSprite2D" parent="Pivot"]
+[node name="Sprite2D" type="AnimatedSprite2D" parent="Pivot" unique_id=529555295]
 position = Vector2(44, -1)
 scale = Vector2(0.2, 0.2)
 sprite_frames = SubResource("SpriteFrames_46d1w")
 animation = &"vulnerable"
 autoplay = "stand"
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_2ng8k")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=37766273]
+libraries/ = SubResource("AnimationLibrary_2ng8k")
 
-[node name="Player Detector" type="Area2D" parent="."]
+[node name="Player Detector" type="Area2D" parent="." unique_id=174814271]
 position = Vector2(-4, 5)
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Player Detector"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player Detector" unique_id=685808075]
 position = Vector2(0, -13)
 shape = SubResource("RectangleShape2D_k76xx")
 
-[node name="HurtBox" type="Area2D" parent="."]
+[node name="HurtBox" type="Area2D" parent="." unique_id=809241335]
 position = Vector2(44, -1)
 scale = Vector2(0.2, 0.2)
 collision_layer = 32
@@ -207,11 +205,11 @@ monitoring = false
 monitorable = false
 script = ExtResource("8_jrr2h")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="HurtBox"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HurtBox" unique_id=414221056]
 position = Vector2(-225, -30)
 shape = SubResource("CapsuleShape2D_qrnk6")
 
-[node name="HitBox" type="Area2D" parent="."]
+[node name="HitBox" type="Area2D" parent="." unique_id=1742551374]
 collision_layer = 16
 collision_mask = 8
 monitoring = false
@@ -219,20 +217,20 @@ monitorable = false
 script = ExtResource("23_mhe5e")
 metadata/_custom_type_script = "uid://cfdlbfbudy12s"
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox" unique_id=1159437300]
 position = Vector2(-10, 22)
 rotation = 1.5708
 shape = SubResource("CapsuleShape2D_5gsta")
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=306042506]
 stream = ExtResource("24_nij4v")
 bus = &"SFX"
 
-[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="."]
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="." unique_id=1581181757]
 stream = ExtResource("25_n42kg")
 bus = &"SFX"
 
-[node name="AudioStreamPlayer3" type="AudioStreamPlayer" parent="."]
+[node name="AudioStreamPlayer3" type="AudioStreamPlayer" parent="." unique_id=482652840]
 stream = ExtResource("26_68c7f")
 bus = &"SFX"
 

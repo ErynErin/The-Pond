@@ -1,4 +1,4 @@
-[gd_scene load_steps=14 format=3 uid="uid://3nn0ehofi3pv"]
+[gd_scene format=3 uid="uid://3nn0ehofi3pv"]
 
 [ext_resource type="PackedScene" uid="uid://mo3hkwq7pjdf" path="res://scenes/Player/player_phase1.tscn" id="1_oupth"]
 [ext_resource type="Texture2D" uid="uid://dwlrwp06gq2rf" path="res://assets/blurred circle.png" id="1_tk6ho"]
@@ -21,22 +21,22 @@ bg_color = Color(0.6, 0.6, 0.6, 0)
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pp3yt"]
 bg_color = Color(1, 0.321569, 0.364706, 1)
 
-[node name="Node2D" type="Node2D"]
+[node name="Node2D" type="Node2D" unique_id=62604086]
 
-[node name="Shadow" type="Sprite2D" parent="."]
+[node name="Shadow" type="Sprite2D" parent="." unique_id=31878949]
 modulate = Color(1, 1, 1, 0.3137255)
 position = Vector2(-1931, 585.5625)
 scale = Vector2(0.1, 0.02624999)
 texture = ExtResource("1_tk6ho")
 offset = Vector2(0, 900)
 
-[node name="player" parent="." instance=ExtResource("1_oupth")]
+[node name="player" parent="." unique_id=693791004 instance=ExtResource("1_oupth")]
 z_index = 5
 position = Vector2(-1380, 282)
 scale = Vector2(0.5, 0.5)
 shadow_path = NodePath("../Shadow")
 
-[node name="Camera2D2" type="Camera2D" parent="player"]
+[node name="Camera2D2" type="Camera2D" parent="player" unique_id=239994534]
 position = Vector2(-43.9999, 742)
 scale = Vector2(0.3, 0.3)
 offset = Vector2(0, -400)
@@ -48,23 +48,23 @@ position_smoothing_enabled = true
 editor_draw_limits = true
 editor_draw_drag_margin = true
 
-[node name="AnglerFish" parent="." instance=ExtResource("2_jiud7")]
+[node name="AnglerFish" parent="." unique_id=888579167 instance=ExtResource("2_jiud7")]
 position = Vector2(-448.99982, 449)
 scale = Vector2(0.445, 0.445)
 
-[node name="StaticBody2D" type="StaticBody2D" parent="."]
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1715502184]
 collision_layer = 3
 collision_mask = 3
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=958852060]
 shape = SubResource("WorldBoundaryShape2D_jiud7")
 
-[node name="GUI" type="CanvasLayer" parent="."]
+[node name="GUI" type="CanvasLayer" parent="." unique_id=1169022213]
 layer = 10
 scale = Vector2(0.6, 0.6)
 transform = Transform2D(0.6, 0, 0, 0.6, 0, 0)
 
-[node name="HealthBar" type="ProgressBar" parent="GUI"]
+[node name="HealthBar" type="ProgressBar" parent="GUI" unique_id=810381202]
 offset_left = 458.0
 offset_top = 157.0
 offset_right = 787.0
@@ -76,28 +76,28 @@ theme_override_styles/fill = SubResource("StyleBoxFlat_pp3yt")
 value = 50.0
 script = ExtResource("3_8qsir")
 
-[node name="Gen UI" type="TextureRect" parent="GUI"]
+[node name="Gen UI" type="TextureRect" parent="GUI" unique_id=1586165353]
 offset_right = 3206.4
 offset_bottom = 1803.6
 texture = ExtResource("4_of1b3")
 
-[node name="Lighting" type="CanvasModulate" parent="."]
+[node name="Lighting" type="CanvasModulate" parent="." unique_id=1483879500]
 light_mask = 0
 visibility_layer = 0
 color = Color(0.58431375, 0.58431375, 0.58431375, 1)
 
-[node name="JuiceBox" parent="." instance=ExtResource("5_pp3yt")]
+[node name="JuiceBox" parent="." unique_id=1122386877 instance=ExtResource("5_pp3yt")]
 position = Vector2(-1883.0001, 602)
 scale = Vector2(0.7, 0.7)
 
-[node name="JuiceBoxHideSpot2" parent="." instance=ExtResource("6_mm04r")]
+[node name="JuiceBoxHideSpot2" parent="." unique_id=2005117010 instance=ExtResource("6_mm04r")]
 position = Vector2(-2840, 704)
 scale = Vector2(0.71, 0.71)
 
-[node name="JuiceBox2" parent="." instance=ExtResource("7_4rwhn")]
+[node name="JuiceBox2" parent="." unique_id=1971543057 instance=ExtResource("7_4rwhn")]
 position = Vector2(-3850.0002, 602)
 scale = Vector2(0.77, 0.77)
 
-[node name="JuiceBoxHideSpot" parent="." instance=ExtResource("5_of1b3")]
+[node name="JuiceBoxHideSpot" parent="." unique_id=239024587 instance=ExtResource("5_of1b3")]
 position = Vector2(-2309, 685)
 scale = Vector2(0.78, 0.78)

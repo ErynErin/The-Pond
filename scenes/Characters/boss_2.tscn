@@ -1,4 +1,4 @@
-[gd_scene load_steps=50 format=3 uid="uid://tg2fgqghhh5c"]
+[gd_scene format=3 uid="uid://tg2fgqghhh5c"]
 
 [ext_resource type="Texture2D" uid="uid://upsvvtfj213" path="res://assets/Characters/Squid/DEATHSQUID/DEATHSQUID_0000.png" id="1_3rxdx"]
 [ext_resource type="Script" uid="uid://b54dul470kn3f" path="res://scenes/Characters/boss_2.gd" id="1_osqvv"]
@@ -92,7 +92,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("15_fb3uo")
 }],
-"loop": false,
+"loop": 0,
 "name": &"death",
 "speed": 7.0
 }, {
@@ -115,7 +115,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("21_jd7p5")
 }],
-"loop": false,
+"loop": 0,
 "name": &"hit",
 "speed": 7.0
 }, {
@@ -165,7 +165,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("30_va7aa")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idle",
 "speed": 7.0
 }]
@@ -240,54 +240,52 @@ _data = {
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xok1n"]
 size = Vector2(109, 1105)
 
-[node name="Scornus" type="CharacterBody2D"]
+[node name="Scornus" type="CharacterBody2D" unique_id=1030135792]
 collision_layer = 2
 collision_mask = 2
 script = ExtResource("1_osqvv")
 
-[node name="Pivot" type="Node2D" parent="."]
+[node name="Pivot" type="Node2D" parent="." unique_id=234642862]
 
-[node name="body" type="AnimatedSprite2D" parent="Pivot"]
+[node name="body" type="AnimatedSprite2D" parent="Pivot" unique_id=885302618]
 position = Vector2(217, 50)
 sprite_frames = SubResource("SpriteFrames_1he7j")
 animation = &"idle"
 
-[node name="HurtBox" type="Area2D" parent="Pivot"]
+[node name="HurtBox" type="Area2D" parent="Pivot" unique_id=2125656184]
 collision_layer = 32
 collision_mask = 4
 script = ExtResource("50_osqvv")
 metadata/_custom_type_script = "uid://dktsel320mpw7"
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Pivot/HurtBox"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pivot/HurtBox" unique_id=97133877]
 position = Vector2(0, -30)
 shape = SubResource("CapsuleShape2D_5tmlc")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=707567939]
 position = Vector2(0, -30)
 shape = SubResource("CapsuleShape2D_5tmlc")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_osqvv")
-}
-autoplay = "idle"
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1799590814]
+libraries/ = SubResource("AnimationLibrary_osqvv")
+autoplay = &"idle"
 
-[node name="PlayerDetector" type="Area2D" parent="."]
+[node name="PlayerDetector" type="Area2D" parent="." unique_id=204514730]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="PlayerDetector"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PlayerDetector" unique_id=1794140298]
 position = Vector2(-649, 118)
 shape = SubResource("RectangleShape2D_xok1n")
 
-[node name="RayCastRight" type="RayCast2D" parent="."]
+[node name="RayCastRight" type="RayCast2D" parent="." unique_id=1259327502]
 target_position = Vector2(284, 0)
 
-[node name="RayCastDown" type="RayCast2D" parent="."]
+[node name="RayCastDown" type="RayCast2D" parent="." unique_id=850478502]
 target_position = Vector2(0, 290)
 
-[node name="RayCastLeft" type="RayCast2D" parent="."]
+[node name="RayCastLeft" type="RayCast2D" parent="." unique_id=1231585199]
 target_position = Vector2(-284, 0)
 
-[node name="DebugLabel" type="Label" parent="."]
+[node name="DebugLabel" type="Label" parent="." unique_id=1598199922]
 visible = false
 offset_left = -75.0
 offset_top = -304.0
@@ -296,25 +294,25 @@ offset_bottom = -235.0
 theme_override_font_sizes/font_size = 50
 text = "debug"
 
-[node name="Screech" type="AudioStreamPlayer" parent="."]
+[node name="Screech" type="AudioStreamPlayer" parent="." unique_id=994437594]
 stream = ExtResource("39_gli2l")
 volume_db = -10.0
 bus = &"SFX"
 
-[node name="Ball" type="AudioStreamPlayer" parent="."]
+[node name="Ball" type="AudioStreamPlayer" parent="." unique_id=702417224]
 stream = ExtResource("40_gli2l")
 bus = &"SFX"
 
-[node name="Ink" type="AudioStreamPlayer" parent="."]
+[node name="Ink" type="AudioStreamPlayer" parent="." unique_id=6233688]
 stream = ExtResource("41_fb3uo")
 volume_db = -4.0
 bus = &"SFX"
 
-[node name="Hurt" type="AudioStreamPlayer" parent="."]
+[node name="Hurt" type="AudioStreamPlayer" parent="." unique_id=1802288186]
 stream = ExtResource("42_8ksrf")
 bus = &"SFX"
 
-[node name="BGM" type="AudioStreamPlayer" parent="."]
+[node name="BGM" type="AudioStreamPlayer" parent="." unique_id=2048464312]
 stream = ExtResource("43_gli2l")
 volume_db = -10.0
 bus = &"Background Music"

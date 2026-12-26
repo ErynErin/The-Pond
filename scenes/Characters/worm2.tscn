@@ -1,4 +1,4 @@
-[gd_scene load_steps=47 format=3 uid="uid://bk0xwmpj0makb"]
+[gd_scene format=3 uid="uid://bk0xwmpj0makb"]
 
 [ext_resource type="Script" uid="uid://cwyxdtcta4nxl" path="res://scenes/Characters/worm_2.gd" id="1_pck0p"]
 [ext_resource type="Texture2D" uid="uid://dwlrwp06gq2rf" path="res://assets/blurred circle.png" id="2_h1fup"]
@@ -57,7 +57,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("7_q7wuh")
 }],
-"loop": true,
+"loop": 1,
 "name": &"crawl",
 "speed": 5.0
 }, {
@@ -65,7 +65,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("8_saswt")
 }],
-"loop": true,
+"loop": 1,
 "name": &"ground1",
 "speed": 5.0
 }, {
@@ -73,7 +73,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("9_lgisf")
 }],
-"loop": true,
+"loop": 1,
 "name": &"ground2",
 "speed": 5.0
 }, {
@@ -81,7 +81,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("10_iicmh")
 }],
-"loop": true,
+"loop": 1,
 "name": &"ground3",
 "speed": 5.0
 }, {
@@ -89,7 +89,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("11_hrupv")
 }],
-"loop": true,
+"loop": 1,
 "name": &"rest",
 "speed": 5.0
 }, {
@@ -121,7 +121,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("19_tkh8q")
 }],
-"loop": false,
+"loop": 0,
 "name": &"spawn1",
 "speed": 7.0
 }, {
@@ -153,7 +153,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("27_2nwc4")
 }],
-"loop": false,
+"loop": 0,
 "name": &"spawn2",
 "speed": 7.0
 }, {
@@ -185,7 +185,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("35_ls70s")
 }],
-"loop": false,
+"loop": 0,
 "name": &"spawn3",
 "speed": 7.0
 }]
@@ -270,61 +270,59 @@ height = 1810.0
 radius = 81.0
 height = 368.0
 
-[node name="Worm" type="CharacterBody2D"]
+[node name="Worm" type="CharacterBody2D" unique_id=2029537729]
 collision_layer = 2
 collision_mask = 2
 script = ExtResource("1_pck0p")
 
-[node name="Shadow" type="Sprite2D" parent="."]
+[node name="Shadow" type="Sprite2D" parent="." unique_id=1668711265]
 self_modulate = Color(1, 1, 1, 0.3137255)
 position = Vector2(3.249998, 164)
 scale = Vector2(0.781875, 0.17500001)
 texture = ExtResource("2_h1fup")
 
-[node name="Pivot" type="Node2D" parent="."]
+[node name="Pivot" type="Node2D" parent="." unique_id=899435736]
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Pivot"]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Pivot" unique_id=288905085]
 scale = Vector2(0.2, 0.2)
 sprite_frames = SubResource("SpriteFrames_46d1w")
 animation = &"crawl"
 
-[node name="BiteBox" type="Area2D" parent="Pivot"]
+[node name="BiteBox" type="Area2D" parent="Pivot" unique_id=227753075]
 collision_layer = 16
 collision_mask = 8
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Pivot/BiteBox"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pivot/BiteBox" unique_id=975820205]
 position = Vector2(-120, 38.915)
 shape = SubResource("CapsuleShape2D_tiyqp")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_2ng8k")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1777871142]
+libraries/ = SubResource("AnimationLibrary_2ng8k")
 
-[node name="Timer" type="Timer" parent="."]
+[node name="Timer" type="Timer" parent="." unique_id=289539473]
 
-[node name="HurtBox" type="Area2D" parent="."]
+[node name="HurtBox" type="Area2D" parent="." unique_id=1788359411]
 scale = Vector2(0.2, 0.2)
 collision_layer = 32
 collision_mask = 4
 script = ExtResource("36_f7t47")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="HurtBox"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HurtBox" unique_id=614457515]
 position = Vector2(-35, 205)
 rotation = 1.5708
 shape = SubResource("CapsuleShape2D_qrnk6")
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1621618633]
 stream = ExtResource("37_uwl1q")
 volume_db = 3.0
 pitch_scale = 0.6
 bus = &"SFX"
 
-[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="."]
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="." unique_id=862354825]
 stream = ExtResource("38_ioai1")
 bus = &"SFX"
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=609635402]
 position = Vector2(-1, 39)
 rotation = 1.5707964
 shape = SubResource("CapsuleShape2D_43g0s")

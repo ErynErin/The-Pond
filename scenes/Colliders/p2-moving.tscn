@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://8cmfe7p7qtwt"]
+[gd_scene format=3 uid="uid://8cmfe7p7qtwt"]
 
 [ext_resource type="Script" uid="uid://c7b6yy075t0a2" path="res://scenes/Colliders/p_1_moving.gd" id="1_hneu4"]
 [ext_resource type="Texture2D" uid="uid://ceneb6i0b2nc1" path="res://assets/Colliders/phase_2_moving.png" id="2_hneu4"]
@@ -45,30 +45,28 @@ _data = {
 &"new_animation": SubResource("Animation_qrwvv")
 }
 
-[node name="Path2D" type="Path2D"]
+[node name="Path2D" type="Path2D" unique_id=1100132306]
 script = ExtResource("1_hneu4")
 
-[node name="PathFollow2D" type="PathFollow2D" parent="."]
+[node name="PathFollow2D" type="PathFollow2D" parent="." unique_id=1628578398]
 rotation = -0.009646
 progress = 346.83
 rotates = false
 
-[node name="RemoteTransform2D" type="RemoteTransform2D" parent="PathFollow2D"]
+[node name="RemoteTransform2D" type="RemoteTransform2D" parent="PathFollow2D" unique_id=1376540476]
 remote_path = NodePath("../../AnimatableBody2D")
 
-[node name="AnimatableBody2D" type="AnimatableBody2D" parent="."]
+[node name="AnimatableBody2D" type="AnimatableBody2D" parent="." unique_id=2041223478]
 rotation = -0.009646
 scale = Vector2(0.99999994, 0.99999994)
 
-[node name="Sprite2D" type="Sprite2D" parent="AnimatableBody2D"]
+[node name="Sprite2D" type="Sprite2D" parent="AnimatableBody2D" unique_id=736984566]
 scale = Vector2(0.16, 0.16)
 texture = ExtResource("2_hneu4")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatableBody2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AnimatableBody2D" unique_id=1929100691]
 rotation = -1.5708
 shape = SubResource("CapsuleShape2D_ab58e")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_hsak5")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1699573364]
+libraries/ = SubResource("AnimationLibrary_hsak5")

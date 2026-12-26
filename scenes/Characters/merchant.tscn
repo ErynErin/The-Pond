@@ -1,4 +1,4 @@
-[gd_scene load_steps=19 format=3 uid="uid://bd1qu81rucmuf"]
+[gd_scene format=3 uid="uid://bd1qu81rucmuf"]
 
 [ext_resource type="Script" uid="uid://c7uosxndqn2iv" path="res://scripts/merchant.gd" id="1_12ke4"]
 [ext_resource type="Texture2D" uid="uid://4bfnf0qvptgi" path="res://assets/Characters/Merchant/Sol_Idle/Sol_1.png" id="2_m0sul"]
@@ -47,7 +47,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("10_3e3y4")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idle",
 "speed": 9.0
 }, {
@@ -61,7 +61,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("13_xf0xi")
 }],
-"loop": true,
+"loop": 1,
 "name": &"talk",
 "speed": 6.0
 }]
@@ -69,29 +69,29 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_7rnkl"]
 size = Vector2(1463, 1651)
 
-[node name="Merchant" type="AnimatedSprite2D"]
+[node name="Merchant" type="AnimatedSprite2D" unique_id=960331886]
 sprite_frames = SubResource("SpriteFrames_7uljk")
 animation = &"talk"
 autoplay = "idle"
 frame_progress = 0.926525
 script = ExtResource("1_12ke4")
 
-[node name="InteractionArea" parent="." instance=ExtResource("3_7rnkl")]
+[node name="InteractionArea" parent="." unique_id=809724354 instance=ExtResource("3_7rnkl")]
 collision_mask = 128
 action_name = "talk"
 y_position = 150.0
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractionArea"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="InteractionArea" unique_id=1627792926]
 position = Vector2(72.5, -8.5)
 shape = SubResource("RectangleShape2D_7rnkl")
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=968916142]
 stream = ExtResource("15_02hce")
 bus = &"SFX"
 
-[node name="CanvasLayer" type="CanvasLayer" parent="."]
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1419042120]
 
-[node name="Label" type="Label" parent="CanvasLayer"]
+[node name="Label" type="Label" parent="CanvasLayer" unique_id=202792685]
 anchors_preset = 7
 anchor_left = 0.5
 anchor_top = 1.0

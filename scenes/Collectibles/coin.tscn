@@ -1,4 +1,4 @@
-[gd_scene load_steps=24 format=3 uid="uid://ndj7mg5x2uqd"]
+[gd_scene format=3 uid="uid://ndj7mg5x2uqd"]
 
 [ext_resource type="Script" uid="uid://bpsfmv8hsenh1" path="res://scripts/coin.gd" id="1_7x5bc"]
 [ext_resource type="Texture2D" uid="uid://bhxnauro7fcac" path="res://assets/Sprites/Coin/cap1.png" id="2_paq7y"]
@@ -70,7 +70,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("17_gt2e8")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 6.0
 }]
@@ -139,34 +139,32 @@ _data = {
 &"collect": SubResource("Animation_l7sva")
 }
 
-[node name="coin" type="Area2D"]
+[node name="coin" type="Area2D" unique_id=832861572]
 script = ExtResource("1_7x5bc")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=185397046]
 scale = Vector2(1.5, 1.5)
 sprite_frames = SubResource("SpriteFrames_anlxc")
 autoplay = "default"
 frame_progress = 0.166936
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1332777173]
 scale = Vector2(0.4, 0.4)
 shape = SubResource("CircleShape2D_6vlgc")
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1350383091]
 stream = ExtResource("18_txl5x")
 volume_db = -5.0
 pitch_scale = 1.1
 bus = &"SFX"
 
-[node name="Area2D" type="Area2D" parent="."]
+[node name="Area2D" type="Area2D" parent="." unique_id=1095883435]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1107718421]
 scale = Vector2(0.4, 0.4)
 shape = SubResource("CircleShape2D_6vlgc")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_fdfvv")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1714122661]
+libraries/ = SubResource("AnimationLibrary_fdfvv")
 
 [connection signal="body_entered" from="Area2D" to="." method="_on_area_2d_body_entered"]

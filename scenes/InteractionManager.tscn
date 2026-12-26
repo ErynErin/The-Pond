@@ -1,12 +1,12 @@
-[gd_scene load_steps=2 format=3 uid="uid://bh0sdjp5rwhb6"]
+[gd_scene format=3 uid="uid://bh0sdjp5rwhb6"]
 
 [ext_resource type="Script" uid="uid://70gqth8jxden" path="res://scripts/InteractionManager.gd" id="1_rddhf"]
 
-[node name="InteractionManager" type="Node2D" groups=["player"]]
+[node name="InteractionManager" type="Node2D" unique_id=785051363 groups=["player"]]
 z_index = 20
 script = ExtResource("1_rddhf")
 
-[node name="text" type="Label" parent="."]
+[node name="text" type="Label" parent="." unique_id=2063912377]
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
@@ -19,7 +19,7 @@ text = "[E] to interact"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Panel" type="Panel" parent="."]
+[node name="Panel" type="Panel" parent="." unique_id=435478341]
 z_index = -1
 offset_left = -69.0
 offset_right = 70.0

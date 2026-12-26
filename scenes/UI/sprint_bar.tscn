@@ -1,17 +1,17 @@
-[gd_scene load_steps=0 format=3 uid="uid://ctnipybhrd7qn"]
+[gd_scene format=3 uid="uid://ctnipybhrd7qn"]
 
-[node name="sprint bar" type="Control"]
+[node name="sprint bar" type="Control" unique_id=501751584]
 layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="TextureProgressBar" type="TextureProgressBar" parent="."]
+[node name="TextureProgressBar" type="TextureProgressBar" parent="." unique_id=1491270472]
 layout_mode = 0
 offset_right = 40.0
 offset_bottom = 40.0
 
-[node name="NinePatchRect" type="NinePatchRect" parent="."]
+[node name="NinePatchRect" type="NinePatchRect" parent="." unique_id=1349745805]
 layout_mode = 0
 offset_right = 55.0
 offset_bottom = 23.0

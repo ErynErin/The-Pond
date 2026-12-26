@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="InvItem" load_steps=3 format=3 uid="uid://d36tom1si6b3s"]
+[gd_resource type="Resource" script_class="InvItem" format=3 uid="uid://d36tom1si6b3s"]
 
 [ext_resource type="Script" uid="uid://bokjf5n5vyr5r" path="res://scenes/inventory_things/inv_item.gd" id="1_qjd3j"]
 

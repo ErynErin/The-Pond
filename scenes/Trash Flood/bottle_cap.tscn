@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=3 uid="uid://bqfbvucv803b8"]
+[gd_scene format=3 uid="uid://bqfbvucv803b8"]
 
 [ext_resource type="Script" uid="uid://cfdlbfbudy12s" path="res://scripts/hitbox.gd" id="1_cm5dw"]
 [ext_resource type="Script" uid="uid://4gd7t7h2xa5t" path="res://scenes/Trash Flood/trash.gd" id="1_pny62"]
@@ -47,28 +47,26 @@ _data = {
 &"spin": SubResource("Animation_pny62")
 }
 
-[node name="Trash1" type="Node2D"]
+[node name="Trash1" type="Node2D" unique_id=1880876993]
 script = ExtResource("1_pny62")
 
-[node name="Sprite2D" type="Sprite2D" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1728964109]
 scale = Vector2(0.6, 0.6)
 texture = SubResource("CompressedTexture2D_nneyx")
 
-[node name="HitBox" type="Area2D" parent="."]
+[node name="HitBox" type="Area2D" parent="." unique_id=1836159067]
 collision_layer = 16
 collision_mask = 8
 script = ExtResource("1_cm5dw")
 damage = 5
 metadata/_custom_type_script = "uid://cfdlbfbudy12s"
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HitBox" unique_id=895402554]
 position = Vector2(2, -2)
 shape = SubResource("CircleShape2D_pny62")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_51nri")
-}
-autoplay = "spin"
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1194869233]
+libraries/ = SubResource("AnimationLibrary_51nri")
+autoplay = &"spin"
 
 [connection signal="body_entered" from="HitBox" to="." method="_on_hit_box_body_entered"]

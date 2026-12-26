@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://c14hdfxkeedb6"]
+[gd_scene format=3 uid="uid://c14hdfxkeedb6"]
 
 [ext_resource type="PackedScene" uid="uid://mo3hkwq7pjdf" path="res://scenes/Player/player_phase1.tscn" id="1_yvjp0"]
 [ext_resource type="Script" uid="uid://d22ltv5khw2fa" path="res://scripts/health_bar.gd" id="2_pdmwp"]
@@ -16,14 +16,14 @@ bg_color = Color(0.6, 0.6, 0.6, 0)
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pp3yt"]
 bg_color = Color(1, 0.321569, 0.364706, 1)
 
-[node name="Node2D" type="Node2D"]
+[node name="Node2D" type="Node2D" unique_id=736114329]
 
-[node name="player" parent="." instance=ExtResource("1_yvjp0")]
+[node name="player" parent="." unique_id=858638685 instance=ExtResource("1_yvjp0")]
 z_index = 5
 position = Vector2(-1380, 282)
 scale = Vector2(0.5, 0.5)
 
-[node name="Camera2D2" type="Camera2D" parent="player"]
+[node name="Camera2D2" type="Camera2D" parent="player" unique_id=1737437995]
 position = Vector2(-43.9999, 742)
 scale = Vector2(0.3, 0.3)
 offset = Vector2(0, -400)
@@ -35,19 +35,19 @@ position_smoothing_enabled = true
 editor_draw_limits = true
 editor_draw_drag_margin = true
 
-[node name="StaticBody2D" type="StaticBody2D" parent="."]
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=4904337]
 collision_layer = 3
 collision_mask = 3
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1171252270]
 shape = SubResource("WorldBoundaryShape2D_jiud7")
 
-[node name="GUI" type="CanvasLayer" parent="."]
+[node name="GUI" type="CanvasLayer" parent="." unique_id=1829462403]
 layer = 10
 scale = Vector2(0.6, 0.6)
 transform = Transform2D(0.6, 0, 0, 0.6, 0, 0)
 
-[node name="HealthBar" type="ProgressBar" parent="GUI"]
+[node name="HealthBar" type="ProgressBar" parent="GUI" unique_id=927864036]
 offset_left = 458.0
 offset_top = 157.0
 offset_right = 787.0
@@ -59,11 +59,11 @@ theme_override_styles/fill = SubResource("StyleBoxFlat_pp3yt")
 value = 50.0
 script = ExtResource("2_pdmwp")
 
-[node name="Gen UI" type="TextureRect" parent="GUI"]
+[node name="Gen UI" type="TextureRect" parent="GUI" unique_id=1447703255]
 offset_right = 3206.4
 offset_bottom = 1803.6
 texture = ExtResource("3_7m68f")
 
-[node name="Kingstar" parent="." instance=ExtResource("4_paev0")]
+[node name="Kingstar" parent="." unique_id=1283213887 instance=ExtResource("4_paev0")]
 position = Vector2(-137, 399)
 scale = Vector2(0.6, 0.6)

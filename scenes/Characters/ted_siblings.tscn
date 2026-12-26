@@ -1,4 +1,4 @@
-[gd_scene load_steps=14 format=3 uid="uid://b8u3ukm3isipo"]
+[gd_scene format=3 uid="uid://b8u3ukm3isipo"]
 
 [ext_resource type="Texture2D" uid="uid://cjt4n5gr8b8wj" path="res://assets/BG/Ted_Siblings/1/sibling1_01.png" id="1_xroo1"]
 [ext_resource type="Texture2D" uid="uid://damta5qeb86hu" path="res://assets/BG/Ted_Siblings/1/sibling1_02.png" id="2_oupm7"]
@@ -20,7 +20,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("3_lghcv")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 3.0
 }]
@@ -34,7 +34,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("5_a7ix1")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 3.0
 }]
@@ -48,7 +48,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("7_1jy8n")
 }],
-"loop": true,
+"loop": 1,
 "name": &"default",
 "speed": 3.0
 }]
@@ -163,30 +163,28 @@ _data = {
 &"loop": SubResource("Animation_xroo1")
 }
 
-[node name="Ted Siblings" type="Node2D"]
+[node name="Ted Siblings" type="Node2D" unique_id=1040445270]
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2068021472]
 position = Vector2(-163, 34)
 sprite_frames = SubResource("SpriteFrames_r3qed")
 autoplay = "default"
 frame_progress = 0.303831
 
-[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D2" type="AnimatedSprite2D" parent="." unique_id=802396708]
 position = Vector2(321, -390)
 scale = Vector2(0.8, 0.8)
 sprite_frames = SubResource("SpriteFrames_6tsf6")
 autoplay = "default"
 frame_progress = 0.231918
 
-[node name="AnimatedSprite2D3" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D3" type="AnimatedSprite2D" parent="." unique_id=1349597553]
 position = Vector2(263, 192)
 scale = Vector2(0.8, 0.8)
 sprite_frames = SubResource("SpriteFrames_a4v8l")
 autoplay = "default"
 frame_progress = 0.910567
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_oupm7")
-}
-autoplay = "loop"
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=384931689]
+libraries/ = SubResource("AnimationLibrary_oupm7")
+autoplay = &"loop"

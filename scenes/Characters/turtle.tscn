@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://d38gbeoyt7da5"]
+[gd_scene format=3 uid="uid://d38gbeoyt7da5"]
 
 [ext_resource type="Texture2D" uid="uid://c6lx5aa2vob27" path="res://assets/Characters/Turtle/turtle idle0000.png" id="1_vx4p2"]
 [ext_resource type="Texture2D" uid="uid://blpp155dpnx7q" path="res://assets/Characters/Turtle/turtle idle0001.png" id="2_02c2j"]
@@ -32,19 +32,19 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("7_1ndca")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idle",
 "speed": 5.0
 }]
 
-[node name="Turtle" type="CharacterBody2D"]
+[node name="Turtle" type="CharacterBody2D" unique_id=1311779144]
 collision_mask = 0
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1825716660]
 sprite_frames = SubResource("SpriteFrames_k0kgs")
 animation = &"idle"
 autoplay = "idle"
 frame_progress = 0.412519
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1459241881]
 polygon = PackedVector2Array(-654, -860, -242, 892, 698, 853, 748, 136, 614, -660)

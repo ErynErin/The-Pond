@@ -1,4 +1,4 @@
-[gd_scene load_steps=22 format=3 uid="uid://cmole1wjk2k70"]
+[gd_scene format=3 uid="uid://cmole1wjk2k70"]
 
 [ext_resource type="Theme" uid="uid://bxycdq0lkine8" path="res://assets/Themes/balloon_theme.tres" id="1_eq7wg"]
 [ext_resource type="Script" uid="uid://bshybnqtmehsh" path="res://scripts/merchant_shop.gd" id="1_nhdr3"]
@@ -27,18 +27,6 @@ corner_radius_top_right = 40
 corner_radius_bottom_right = 40
 corner_radius_bottom_left = 40
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8sbd5"]
-bg_color = Color(0.672165, 0.534945, 0.291969, 1)
-border_width_left = 8
-border_width_top = 8
-border_width_right = 8
-border_width_bottom = 8
-border_color = Color(0.545098, 0.376471, 0.14902, 1)
-corner_radius_top_left = 40
-corner_radius_top_right = 40
-corner_radius_bottom_right = 40
-corner_radius_bottom_left = 40
-
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_opqmd"]
 bg_color = Color(0.37, 0.29267, 0.1591, 1)
 border_width_left = 8
@@ -46,6 +34,18 @@ border_width_top = 8
 border_width_right = 8
 border_width_bottom = 8
 border_color = Color(0.25, 0.170917, 0.0675, 1)
+corner_radius_top_left = 40
+corner_radius_top_right = 40
+corner_radius_bottom_right = 40
+corner_radius_bottom_left = 40
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8sbd5"]
+bg_color = Color(0.672165, 0.534945, 0.291969, 1)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0.545098, 0.376471, 0.14902, 1)
 corner_radius_top_left = 40
 corner_radius_top_right = 40
 corner_radius_bottom_right = 40
@@ -82,8 +82,8 @@ corner_radius_top_right = 20
 corner_radius_bottom_right = 20
 corner_radius_bottom_left = 20
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_w4xb0"]
-bg_color = Color(0.214703, 0.214703, 0.214703, 0.313726)
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cfgqf"]
+bg_color = Color(0, 0, 0, 0.313726)
 corner_radius_top_left = 20
 corner_radius_top_right = 20
 corner_radius_bottom_right = 20
@@ -96,14 +96,14 @@ corner_radius_top_right = 20
 corner_radius_bottom_right = 20
 corner_radius_bottom_left = 20
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cfgqf"]
-bg_color = Color(0, 0, 0, 0.313726)
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_w4xb0"]
+bg_color = Color(0.214703, 0.214703, 0.214703, 0.313726)
 corner_radius_top_left = 20
 corner_radius_top_right = 20
 corner_radius_bottom_right = 20
 corner_radius_bottom_left = 20
 
-[node name="merchant shop" type="Control"]
+[node name="merchant shop" type="Control" unique_id=1384645449]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -113,14 +113,14 @@ grow_vertical = 2
 theme = ExtResource("1_eq7wg")
 script = ExtResource("1_nhdr3")
 
-[node name="Shop Panel" type="Panel" parent="."]
+[node name="Shop Panel" type="Panel" parent="." unique_id=1518383908]
 self_modulate = Color(0.932959, 0.893323, 0.893059, 1)
 layout_mode = 1
 offset_right = 1920.0
 offset_bottom = 1080.0
 theme_override_styles/panel = SubResource("StyleBoxTexture_786rh")
 
-[node name="Title" type="Label" parent="Shop Panel"]
+[node name="Title" type="Label" parent="Shop Panel" unique_id=1285922500]
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
@@ -137,7 +137,7 @@ text = "Merchant Shop"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Current Stats" type="VBoxContainer" parent="Shop Panel"]
+[node name="Current Stats" type="VBoxContainer" parent="Shop Panel" unique_id=1368498261]
 visible = false
 layout_mode = 1
 anchors_preset = 8
@@ -153,22 +153,22 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 5
 
-[node name="Health Label" type="Label" parent="Shop Panel/Current Stats"]
+[node name="Health Label" type="Label" parent="Shop Panel/Current Stats" unique_id=423159295]
 layout_mode = 2
 theme_override_font_sizes/font_size = 40
 text = "Health: 100"
 
-[node name="Strength Label" type="Label" parent="Shop Panel/Current Stats"]
+[node name="Strength Label" type="Label" parent="Shop Panel/Current Stats" unique_id=869223142]
 layout_mode = 2
 theme_override_font_sizes/font_size = 40
 text = "Strength: 10"
 
-[node name="Speed Label" type="Label" parent="Shop Panel/Current Stats"]
+[node name="Speed Label" type="Label" parent="Shop Panel/Current Stats" unique_id=1556714753]
 layout_mode = 2
 theme_override_font_sizes/font_size = 40
 text = "Speed: 200"
 
-[node name="Buttons" type="VBoxContainer" parent="Shop Panel"]
+[node name="Buttons" type="VBoxContainer" parent="Shop Panel" unique_id=863688141]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -183,16 +183,16 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 25
 
-[node name="Health Button" type="Button" parent="Shop Panel/Buttons"]
+[node name="Health Button" type="Button" parent="Shop Panel/Buttons" unique_id=58742731]
 custom_minimum_size = Vector2(0, 150)
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_styles/focus = SubResource("StyleBoxFlat_b1vcl")
-theme_override_styles/hover = SubResource("StyleBoxFlat_8sbd5")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_opqmd")
 theme_override_styles/normal = SubResource("StyleBoxFlat_b1vcl")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_opqmd")
+theme_override_styles/hover = SubResource("StyleBoxFlat_8sbd5")
+theme_override_styles/focus = SubResource("StyleBoxFlat_b1vcl")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Shop Panel/Buttons/Health Button"]
+[node name="HBoxContainer" type="HBoxContainer" parent="Shop Panel/Buttons/Health Button" unique_id=624632559]
 z_index = 1
 layout_mode = 1
 anchors_preset = 13
@@ -209,39 +209,39 @@ scale = Vector2(0.95, 0.95)
 size_flags_vertical = 3
 theme_override_constants/separation = 40
 
-[node name="Health Icon" type="TextureRect" parent="Shop Panel/Buttons/Health Button/HBoxContainer"]
+[node name="Health Icon" type="TextureRect" parent="Shop Panel/Buttons/Health Button/HBoxContainer" unique_id=348203013]
 layout_mode = 2
 texture = ExtResource("3_eq7wg")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Shop Panel/Buttons/Health Button/HBoxContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="Shop Panel/Buttons/Health Button/HBoxContainer" unique_id=422143281]
 layout_mode = 2
 size_flags_vertical = 4
 
-[node name="Label" type="Label" parent="Shop Panel/Buttons/Health Button/HBoxContainer/VBoxContainer"]
+[node name="Label" type="Label" parent="Shop Panel/Buttons/Health Button/HBoxContainer/VBoxContainer" unique_id=1795883939]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.431373, 0.243137, 0.12549, 1)
 theme_override_fonts/font = ExtResource("4_8sbd5")
 theme_override_font_sizes/font_size = 60
 text = "Increase Health"
 
-[node name="Label2" type="Label" parent="Shop Panel/Buttons/Health Button/HBoxContainer/VBoxContainer"]
+[node name="Label2" type="Label" parent="Shop Panel/Buttons/Health Button/HBoxContainer/VBoxContainer" unique_id=668449095]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.431203, 0.242258, 0.123648, 1)
 theme_override_fonts/font = ExtResource("4_8sbd5")
 theme_override_font_sizes/font_size = 35
 text = "Adds 40% to the player's health"
 
-[node name="Panel" type="PanelContainer" parent="Shop Panel/Buttons/Health Button/HBoxContainer"]
+[node name="Panel" type="PanelContainer" parent="Shop Panel/Buttons/Health Button/HBoxContainer" unique_id=1706843938]
 layout_mode = 2
 size_flags_vertical = 4
 theme_override_styles/panel = SubResource("StyleBoxFlat_35e4j")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Shop Panel/Buttons/Health Button/HBoxContainer/Panel"]
+[node name="HBoxContainer" type="HBoxContainer" parent="Shop Panel/Buttons/Health Button/HBoxContainer/Panel" unique_id=1827832998]
 layout_mode = 2
 size_flags_vertical = 4
 theme_override_constants/separation = 15
 
-[node name="CoinImage" type="TextureRect" parent="Shop Panel/Buttons/Health Button/HBoxContainer/Panel/HBoxContainer"]
+[node name="CoinImage" type="TextureRect" parent="Shop Panel/Buttons/Health Button/HBoxContainer/Panel/HBoxContainer" unique_id=1833670880]
 custom_minimum_size = Vector2(50, 50)
 layout_mode = 2
 size_flags_horizontal = 4
@@ -249,22 +249,22 @@ size_flags_vertical = 4
 texture = ExtResource("6_35e4j")
 expand_mode = 1
 
-[node name="CoinLabel" type="Label" parent="Shop Panel/Buttons/Health Button/HBoxContainer/Panel/HBoxContainer"]
+[node name="CoinLabel" type="Label" parent="Shop Panel/Buttons/Health Button/HBoxContainer/Panel/HBoxContainer" unique_id=1277423849]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.992157, 0.909804, 0.843137, 1)
 theme_override_font_sizes/font_size = 35
 text = " 5 "
 
-[node name="Speed Button" type="Button" parent="Shop Panel/Buttons"]
+[node name="Speed Button" type="Button" parent="Shop Panel/Buttons" unique_id=2104438897]
 custom_minimum_size = Vector2(0, 150)
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_styles/focus = SubResource("StyleBoxFlat_b1vcl")
-theme_override_styles/hover = SubResource("StyleBoxFlat_8sbd5")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_s62yj")
 theme_override_styles/normal = SubResource("StyleBoxFlat_b1vcl")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_s62yj")
+theme_override_styles/hover = SubResource("StyleBoxFlat_8sbd5")
+theme_override_styles/focus = SubResource("StyleBoxFlat_b1vcl")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Shop Panel/Buttons/Speed Button"]
+[node name="HBoxContainer" type="HBoxContainer" parent="Shop Panel/Buttons/Speed Button" unique_id=2135965597]
 z_index = 1
 layout_mode = 1
 anchors_preset = 13
@@ -281,40 +281,40 @@ scale = Vector2(0.95, 0.95)
 size_flags_vertical = 3
 theme_override_constants/separation = 40
 
-[node name="Speed Icon" type="TextureRect" parent="Shop Panel/Buttons/Speed Button/HBoxContainer"]
+[node name="Speed Icon" type="TextureRect" parent="Shop Panel/Buttons/Speed Button/HBoxContainer" unique_id=94063512]
 layout_mode = 2
 texture = ExtResource("4_mknrg")
 stretch_mode = 5
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Shop Panel/Buttons/Speed Button/HBoxContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="Shop Panel/Buttons/Speed Button/HBoxContainer" unique_id=1660592070]
 layout_mode = 2
 size_flags_vertical = 4
 
-[node name="Label" type="Label" parent="Shop Panel/Buttons/Speed Button/HBoxContainer/VBoxContainer"]
+[node name="Label" type="Label" parent="Shop Panel/Buttons/Speed Button/HBoxContainer/VBoxContainer" unique_id=611117697]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.431373, 0.243137, 0.12549, 1)
 theme_override_fonts/font = ExtResource("4_8sbd5")
 theme_override_font_sizes/font_size = 60
 text = "Increase Speed"
 
-[node name="Label2" type="Label" parent="Shop Panel/Buttons/Speed Button/HBoxContainer/VBoxContainer"]
+[node name="Label2" type="Label" parent="Shop Panel/Buttons/Speed Button/HBoxContainer/VBoxContainer" unique_id=1094228437]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.431203, 0.242258, 0.123648, 1)
 theme_override_fonts/font = ExtResource("4_8sbd5")
 theme_override_font_sizes/font_size = 35
 text = "Adds 25% to the player's speed"
 
-[node name="Panel" type="PanelContainer" parent="Shop Panel/Buttons/Speed Button/HBoxContainer"]
+[node name="Panel" type="PanelContainer" parent="Shop Panel/Buttons/Speed Button/HBoxContainer" unique_id=1117748875]
 layout_mode = 2
 size_flags_vertical = 4
 theme_override_styles/panel = SubResource("StyleBoxFlat_35e4j")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Shop Panel/Buttons/Speed Button/HBoxContainer/Panel"]
+[node name="HBoxContainer" type="HBoxContainer" parent="Shop Panel/Buttons/Speed Button/HBoxContainer/Panel" unique_id=1232886355]
 layout_mode = 2
 size_flags_vertical = 4
 theme_override_constants/separation = 15
 
-[node name="CoinImage" type="TextureRect" parent="Shop Panel/Buttons/Speed Button/HBoxContainer/Panel/HBoxContainer"]
+[node name="CoinImage" type="TextureRect" parent="Shop Panel/Buttons/Speed Button/HBoxContainer/Panel/HBoxContainer" unique_id=395952174]
 custom_minimum_size = Vector2(50, 50)
 layout_mode = 2
 size_flags_horizontal = 4
@@ -322,22 +322,22 @@ size_flags_vertical = 4
 texture = ExtResource("6_35e4j")
 expand_mode = 1
 
-[node name="CoinLabel" type="Label" parent="Shop Panel/Buttons/Speed Button/HBoxContainer/Panel/HBoxContainer"]
+[node name="CoinLabel" type="Label" parent="Shop Panel/Buttons/Speed Button/HBoxContainer/Panel/HBoxContainer" unique_id=978433013]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.992157, 0.909804, 0.843137, 1)
 theme_override_font_sizes/font_size = 35
 text = "10"
 
-[node name="Strength Button" type="Button" parent="Shop Panel/Buttons"]
+[node name="Strength Button" type="Button" parent="Shop Panel/Buttons" unique_id=1961245053]
 custom_minimum_size = Vector2(0, 150)
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_styles/focus = SubResource("StyleBoxFlat_b1vcl")
-theme_override_styles/hover = SubResource("StyleBoxFlat_8sbd5")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_s62yj")
 theme_override_styles/normal = SubResource("StyleBoxFlat_b1vcl")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_s62yj")
+theme_override_styles/hover = SubResource("StyleBoxFlat_8sbd5")
+theme_override_styles/focus = SubResource("StyleBoxFlat_b1vcl")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Shop Panel/Buttons/Strength Button"]
+[node name="HBoxContainer" type="HBoxContainer" parent="Shop Panel/Buttons/Strength Button" unique_id=2053369937]
 z_index = 1
 layout_mode = 1
 anchors_preset = 13
@@ -354,40 +354,40 @@ scale = Vector2(0.95, 0.95)
 size_flags_vertical = 3
 theme_override_constants/separation = 15
 
-[node name="Strength Icon" type="TextureRect" parent="Shop Panel/Buttons/Strength Button/HBoxContainer"]
+[node name="Strength Icon" type="TextureRect" parent="Shop Panel/Buttons/Strength Button/HBoxContainer" unique_id=1935401885]
 layout_mode = 2
 texture = ExtResource("5_786rh")
 stretch_mode = 5
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Shop Panel/Buttons/Strength Button/HBoxContainer"]
+[node name="VBoxContainer" type="VBoxContainer" parent="Shop Panel/Buttons/Strength Button/HBoxContainer" unique_id=288593130]
 layout_mode = 2
 size_flags_vertical = 4
 
-[node name="Label" type="Label" parent="Shop Panel/Buttons/Strength Button/HBoxContainer/VBoxContainer"]
+[node name="Label" type="Label" parent="Shop Panel/Buttons/Strength Button/HBoxContainer/VBoxContainer" unique_id=573732407]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.431373, 0.243137, 0.12549, 1)
 theme_override_fonts/font = ExtResource("4_8sbd5")
 theme_override_font_sizes/font_size = 60
 text = "Increase Strength"
 
-[node name="Label2" type="Label" parent="Shop Panel/Buttons/Strength Button/HBoxContainer/VBoxContainer"]
+[node name="Label2" type="Label" parent="Shop Panel/Buttons/Strength Button/HBoxContainer/VBoxContainer" unique_id=33581096]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.431203, 0.242258, 0.123648, 1)
 theme_override_fonts/font = ExtResource("4_8sbd5")
 theme_override_font_sizes/font_size = 35
 text = "Adds 10% to the player's strength"
 
-[node name="Panel" type="PanelContainer" parent="Shop Panel/Buttons/Strength Button/HBoxContainer"]
+[node name="Panel" type="PanelContainer" parent="Shop Panel/Buttons/Strength Button/HBoxContainer" unique_id=525975308]
 layout_mode = 2
 size_flags_vertical = 4
 theme_override_styles/panel = SubResource("StyleBoxFlat_35e4j")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Shop Panel/Buttons/Strength Button/HBoxContainer/Panel"]
+[node name="HBoxContainer" type="HBoxContainer" parent="Shop Panel/Buttons/Strength Button/HBoxContainer/Panel" unique_id=297620115]
 layout_mode = 2
 size_flags_vertical = 4
 theme_override_constants/separation = 15
 
-[node name="CoinImage" type="TextureRect" parent="Shop Panel/Buttons/Strength Button/HBoxContainer/Panel/HBoxContainer"]
+[node name="CoinImage" type="TextureRect" parent="Shop Panel/Buttons/Strength Button/HBoxContainer/Panel/HBoxContainer" unique_id=1896997150]
 custom_minimum_size = Vector2(50, 50)
 layout_mode = 2
 size_flags_horizontal = 4
@@ -395,13 +395,13 @@ size_flags_vertical = 4
 texture = ExtResource("6_35e4j")
 expand_mode = 1
 
-[node name="CoinLabel" type="Label" parent="Shop Panel/Buttons/Strength Button/HBoxContainer/Panel/HBoxContainer"]
+[node name="CoinLabel" type="Label" parent="Shop Panel/Buttons/Strength Button/HBoxContainer/Panel/HBoxContainer" unique_id=964581646]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.992157, 0.909804, 0.843137, 1)
 theme_override_font_sizes/font_size = 35
 text = "10"
 
-[node name="Current Coins" type="PanelContainer" parent="."]
+[node name="Current Coins" type="PanelContainer" parent="." unique_id=1581072410]
 layout_mode = 1
 anchors_preset = 7
 anchor_left = 0.5
@@ -416,50 +416,50 @@ grow_horizontal = 2
 grow_vertical = 0
 theme_override_styles/panel = SubResource("StyleBoxFlat_f1f6r")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Current Coins"]
+[node name="HBoxContainer" type="HBoxContainer" parent="Current Coins" unique_id=1944476088]
 layout_mode = 2
 theme_override_constants/separation = 20
 alignment = 1
 
-[node name="TextureRect" type="TextureRect" parent="Current Coins/HBoxContainer"]
+[node name="TextureRect" type="TextureRect" parent="Current Coins/HBoxContainer" unique_id=2061297425]
 custom_minimum_size = Vector2(70, 70)
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 4
 texture = ExtResource("6_35e4j")
 
-[node name="Label" type="Label" parent="Current Coins/HBoxContainer"]
+[node name="Label" type="Label" parent="Current Coins/HBoxContainer" unique_id=1197077799]
 layout_mode = 2
 size_flags_horizontal = 4
 theme_override_fonts/font = ExtResource("4_8sbd5")
 theme_override_font_sizes/font_size = 50
 text = "00"
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=755494092]
 stream = ExtResource("7_mknrg")
 bus = &"SFX"
 
-[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="."]
+[node name="AudioStreamPlayer2" type="AudioStreamPlayer" parent="." unique_id=464890263]
 stream = ExtResource("8_786rh")
 bus = &"SFX"
 
-[node name="AudioStreamPlayer3" type="AudioStreamPlayer" parent="."]
+[node name="AudioStreamPlayer3" type="AudioStreamPlayer" parent="." unique_id=1078911010]
 stream = ExtResource("11_35e4j")
 bus = &"SFX"
 
-[node name="Exit" type="Button" parent="."]
-layout_mode = 2
+[node name="Exit" type="Button" parent="." unique_id=149653833]
+layout_mode = 0
 offset_left = 1635.0
 offset_top = 68.0
 offset_right = 1782.0
 offset_bottom = 170.0
 theme_override_font_sizes/font_size = 80
-theme_override_styles/hover = SubResource("StyleBoxFlat_w4xb0")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_if5od")
 theme_override_styles/normal = SubResource("StyleBoxFlat_cfgqf")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_if5od")
+theme_override_styles/hover = SubResource("StyleBoxFlat_w4xb0")
 text = "X"
 
-[node name="Insufficient" type="Label" parent="."]
+[node name="Insufficient" type="Label" parent="." unique_id=252428958]
 visible = false
 layout_mode = 1
 anchors_preset = 7
@@ -479,7 +479,7 @@ theme_override_font_sizes/font_size = 40
 text = "Insufficient caps collected!"
 horizontal_alignment = 1
 
-[node name="Timer" type="Timer" parent="."]
+[node name="Timer" type="Timer" parent="." unique_id=1094124744]
 
 [connection signal="pressed" from="Shop Panel/Buttons/Health Button" to="." method="_on_health_button_pressed"]
 [connection signal="pressed" from="Shop Panel/Buttons/Speed Button" to="." method="_on_speed_button_pressed"]

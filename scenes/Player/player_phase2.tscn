@@ -1,4 +1,4 @@
-[gd_scene load_steps=87 format=3 uid="uid://basdg6biv03al"]
+[gd_scene format=3 uid="uid://basdg6biv03al"]
 
 [ext_resource type="Script" uid="uid://qdyt6iet83op" path="res://scripts/player.gd" id="1_copfn"]
 [ext_resource type="Texture2D" uid="uid://doljgsdei1mie" path="res://assets/2nd stage mc/2nd idle/2nd idle0000.png" id="2_7ix7b"]
@@ -118,7 +118,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("12_0hcyq")
 }],
-"loop": false,
+"loop": 0,
 "name": &"death",
 "speed": 11.0
 }, {
@@ -177,7 +177,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("30_vsosx")
 }],
-"loop": false,
+"loop": 0,
 "name": &"eat",
 "speed": 11.0
 }, {
@@ -218,7 +218,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("41_xsbsw")
 }],
-"loop": true,
+"loop": 1,
 "name": &"idle",
 "speed": 11.0
 }, {
@@ -247,7 +247,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("49_sc5es")
 }],
-"loop": false,
+"loop": 0,
 "name": &"jump",
 "speed": 11.0
 }, {
@@ -288,7 +288,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("61_3r7m5")
 }],
-"loop": true,
+"loop": 1,
 "name": &"run",
 "speed": 11.0
 }, {
@@ -335,7 +335,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("75_kdhuw")
 }],
-"loop": true,
+"loop": 1,
 "name": &"walk",
 "speed": 11.0
 }]
@@ -381,51 +381,49 @@ _data = {
 &"hurt": SubResource("Animation_onspj")
 }
 
-[node name="player" type="CharacterBody2D" groups=["player"]]
+[node name="player" type="CharacterBody2D" unique_id=1416725207 groups=["player"]]
 collision_layer = 129
 script = ExtResource("1_copfn")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1619217766]
 position = Vector2(1, -33)
 shape = SubResource("CapsuleShape2D_0mv62")
 
-[node name="Pivot" type="Node2D" parent="."]
+[node name="Pivot" type="Node2D" parent="." unique_id=1148990174]
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Pivot"]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="Pivot" unique_id=448269083]
 position = Vector2(79, -33)
 scale = Vector2(0.6, 0.6)
 sprite_frames = SubResource("SpriteFrames_v3hta")
 animation = &"idle"
 autoplay = "idle"
 
-[node name="Sword" parent="." instance=ExtResource("90_1y3x4")]
+[node name="Sword" parent="." unique_id=639150746 instance=ExtResource("90_1y3x4")]
 position = Vector2(3, 4)
 scale = Vector2(0.6, 0.6)
 
-[node name="HurtBox" type="Area2D" parent="."]
+[node name="HurtBox" type="Area2D" parent="." unique_id=526470948]
 collision_layer = 8
 collision_mask = 16
 script = ExtResource("77_nbw0f")
 metadata/_custom_type_script = "uid://dktsel320mpw7"
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="HurtBox"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="HurtBox" unique_id=220792661]
 position = Vector2(-1, -40)
 shape = SubResource("CapsuleShape2D_jd4uv")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_vy06v")
-}
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1188683694]
+libraries/ = SubResource("AnimationLibrary_vy06v")
 
-[node name="DeathAudio" type="AudioStreamPlayer" parent="."]
+[node name="DeathAudio" type="AudioStreamPlayer" parent="." unique_id=659041607]
 stream = ExtResource("78_gwi1w")
 bus = &"SFX"
 
-[node name="JumpAudio" type="AudioStreamPlayer" parent="."]
+[node name="JumpAudio" type="AudioStreamPlayer" parent="." unique_id=1506645716]
 stream = ExtResource("79_copfn")
 bus = &"SFX"
 
-[node name="HurtAudio" type="AudioStreamPlayer" parent="."]
+[node name="HurtAudio" type="AudioStreamPlayer" parent="." unique_id=102529218]
 stream = ExtResource("80_vb6el")
 volume_db = -18.0
 pitch_scale = 1.2

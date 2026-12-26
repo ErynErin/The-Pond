@@ -1,4 +1,4 @@
-[gd_scene load_steps=26 format=3 uid="uid://b8qdfv53o03ir"]
+[gd_scene format=3 uid="uid://b8qdfv53o03ir"]
 
 [ext_resource type="Script" uid="uid://d2f5fb00lu1hp" path="res://scenes/intro_scene.gd" id="1_gsw8x"]
 [ext_resource type="Texture2D" uid="uid://cstcdjnw86nfs" path="res://assets/BG/Phase 1/1.png" id="2_e4n3y"]
@@ -66,69 +66,69 @@ corner_radius_top_right = 20
 corner_radius_bottom_right = 20
 corner_radius_bottom_left = 20
 
-[node name="Node2D" type="Node2D"]
+[node name="Node2D" type="Node2D" unique_id=980172718]
 script = ExtResource("1_gsw8x")
 
-[node name="Parallax2D" type="Parallax2D" parent="."]
+[node name="Parallax2D" type="Parallax2D" parent="." unique_id=825091731]
 physics_interpolation_mode = 0
 
-[node name="Overlay" type="ColorRect" parent="Parallax2D"]
+[node name="Overlay" type="ColorRect" parent="Parallax2D" unique_id=1478427613]
 offset_left = -2.0
 offset_top = -1056.0
 offset_right = 4226.0
 offset_bottom = 1091.0
 color = Color(0.06469653, 0.06469653, 0.06469653, 0.80784315)
 
-[node name="ParallaxBackground" type="ParallaxBackground" parent="Parallax2D"]
+[node name="ParallaxBackground" type="ParallaxBackground" parent="Parallax2D" unique_id=584294717]
 offset = Vector2(0, -40)
 scale = Vector2(1.5, 1.5)
 transform = Transform2D(1.5, 0, 0, 1.5, 0, -40)
 
-[node name="ParallaxLayer" type="ParallaxLayer" parent="Parallax2D/ParallaxBackground"]
+[node name="ParallaxLayer" type="ParallaxLayer" parent="Parallax2D/ParallaxBackground" unique_id=1395293244]
 motion_mirroring = Vector2(4096, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="Parallax2D/ParallaxBackground/ParallaxLayer"]
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D/ParallaxBackground/ParallaxLayer" unique_id=1579091150]
 position = Vector2(618.80005, 77.8667)
 scale = Vector2(1.87, 1.87)
 texture = ExtResource("2_e4n3y")
 
-[node name="ParallaxLayer2" type="ParallaxLayer" parent="Parallax2D/ParallaxBackground"]
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="Parallax2D/ParallaxBackground" unique_id=811043040]
 motion_scale = Vector2(0.2, 1)
 motion_mirroring = Vector2(4096, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="Parallax2D/ParallaxBackground/ParallaxLayer2"]
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D/ParallaxBackground/ParallaxLayer2" unique_id=1798863377]
 position = Vector2(618.80005, 77.8667)
 scale = Vector2(1.87, 1.87)
 texture = ExtResource("3_7o2p4")
 
-[node name="ParallaxLayer3" type="ParallaxLayer" parent="Parallax2D/ParallaxBackground"]
+[node name="ParallaxLayer3" type="ParallaxLayer" parent="Parallax2D/ParallaxBackground" unique_id=2039430644]
 motion_scale = Vector2(0.35, 1)
 motion_mirroring = Vector2(4096, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="Parallax2D/ParallaxBackground/ParallaxLayer3"]
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D/ParallaxBackground/ParallaxLayer3" unique_id=1116775078]
 position = Vector2(618.80005, 77.8667)
 scale = Vector2(1.87, 1.87)
 texture = ExtResource("4_gl4ak")
 
-[node name="ParallaxLayer4" type="ParallaxLayer" parent="Parallax2D/ParallaxBackground"]
+[node name="ParallaxLayer4" type="ParallaxLayer" parent="Parallax2D/ParallaxBackground" unique_id=1871641350]
 motion_scale = Vector2(0.45, 1)
 motion_mirroring = Vector2(4096, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="Parallax2D/ParallaxBackground/ParallaxLayer4"]
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D/ParallaxBackground/ParallaxLayer4" unique_id=1512391924]
 position = Vector2(618.80005, 77.8667)
 scale = Vector2(1.87, 1.87)
 texture = ExtResource("5_3vmyl")
 
-[node name="ParallaxLayer5" type="ParallaxLayer" parent="Parallax2D/ParallaxBackground"]
+[node name="ParallaxLayer5" type="ParallaxLayer" parent="Parallax2D/ParallaxBackground" unique_id=1222199349]
 motion_scale = Vector2(0.6, 1)
 motion_mirroring = Vector2(4096, 0)
 
-[node name="Sprite2D" type="Sprite2D" parent="Parallax2D/ParallaxBackground/ParallaxLayer5"]
+[node name="Sprite2D" type="Sprite2D" parent="Parallax2D/ParallaxBackground/ParallaxLayer5" unique_id=843008938]
 position = Vector2(618.80005, 77.8667)
 scale = Vector2(1.87, 1.87)
 texture = ExtResource("6_w46aa")
 
-[node name="Shader" type="Sprite2D" parent="."]
+[node name="Shader" type="Sprite2D" parent="." unique_id=18605231]
 material = SubResource("ShaderMaterial_lgy7k")
 position = Vector2(1941.3711, 77.83875)
 rotation = 0.015708
@@ -136,7 +136,7 @@ scale = Vector2(2.8910513, 1.9873577)
 texture = ExtResource("5_t82ha")
 region_rect = Rect2(0, 0, 10000, 1000)
 
-[node name="BG Sprite2" type="Sprite2D" parent="."]
+[node name="BG Sprite2" type="Sprite2D" parent="." unique_id=759766565]
 texture_repeat = 3
 position = Vector2(645.1251, 1008.50006)
 scale = Vector2(2.6167438, 29.461535)
@@ -144,7 +144,7 @@ texture = ExtResource("7_t4q8n")
 region_enabled = true
 region_rect = Rect2(0, 709.673, 1287.6813, 13.5998535)
 
-[node name="BG Sprite" type="Sprite2D" parent="."]
+[node name="BG Sprite" type="Sprite2D" parent="." unique_id=334340573]
 texture_repeat = 2
 position = Vector2(7000, -66)
 scale = Vector2(2.5, 2.5)
@@ -152,45 +152,45 @@ texture = ExtResource("10_gl4ak")
 region_enabled = true
 region_rect = Rect2(0, 0, 10000, 720)
 
-[node name="World Boundaries" type="Node2D" parent="."]
+[node name="World Boundaries" type="Node2D" parent="." unique_id=1337921211]
 position = Vector2(1, 68)
 
-[node name="top" type="StaticBody2D" parent="World Boundaries"]
+[node name="top" type="StaticBody2D" parent="World Boundaries" unique_id=148274567]
 position = Vector2(1, -842.492)
 rotation = 3.14159
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="World Boundaries/top"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="World Boundaries/top" unique_id=1644258545]
 position = Vector2(-4.00001, -68)
 shape = SubResource("WorldBoundaryShape2D_tij55")
 
-[node name="bottom" type="StaticBody2D" parent="World Boundaries"]
+[node name="bottom" type="StaticBody2D" parent="World Boundaries" unique_id=968137114]
 position = Vector2(1, 579)
 collision_layer = 15
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="World Boundaries/bottom"]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="World Boundaries/bottom" unique_id=2127038784]
 position = Vector2(-2, -576)
 shape = SubResource("WorldBoundaryShape2D_8wqor")
 
-[node name="left" type="StaticBody2D" parent="World Boundaries"]
+[node name="left" type="StaticBody2D" parent="World Boundaries" unique_id=844174377]
 position = Vector2(-990, 0)
 physics_material_override = SubResource("PhysicsMaterial_0f06d")
 
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="World Boundaries/left"]
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="World Boundaries/left" unique_id=946935257]
 shape = SubResource("WorldBoundaryShape2D_01j2m")
 
-[node name="Shadow" type="Sprite2D" parent="."]
+[node name="Shadow" type="Sprite2D" parent="." unique_id=749976088]
 modulate = Color(1, 1, 1, 0.3137255)
 position = Vector2(0, -300)
 scale = Vector2(0.3, 0.1)
 texture = SubResource("CompressedTexture2D_e4n3y")
 offset = Vector2(0, 850)
 
-[node name="player" parent="." instance=ExtResource("5_tij55")]
+[node name="player" parent="." unique_id=1779991350 instance=ExtResource("5_tij55")]
 modulate = Color(0.9471994, 0.9471994, 0.9471994, 1)
 position = Vector2(1002.07, 492.033)
 shadow_path = NodePath("../Shadow")
 
-[node name="BG Sprite3" type="Sprite2D" parent="."]
+[node name="BG Sprite3" type="Sprite2D" parent="." unique_id=1403514256]
 texture_repeat = 2
 position = Vector2(7000, -66)
 scale = Vector2(2.5, 2.5)
@@ -198,7 +198,7 @@ texture = ExtResource("12_3vmyl")
 region_enabled = true
 region_rect = Rect2(0, 0, 10000, 720)
 
-[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="."]
+[node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="." unique_id=2146987270]
 clip_contents = true
 offset_left = -1.0
 offset_top = -5.0
@@ -208,9 +208,9 @@ stream = ExtResource("7_ifne3")
 autoplay = true
 expand = true
 
-[node name="CanvasLayer" type="CanvasLayer" parent="."]
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=461195823]
 
-[node name="ScreenFade" type="ColorRect" parent="CanvasLayer"]
+[node name="ScreenFade" type="ColorRect" parent="CanvasLayer" unique_id=1772306507]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -218,7 +218,7 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 1)
 
-[node name="SkipButton" type="Button" parent="CanvasLayer"]
+[node name="SkipButton" type="Button" parent="CanvasLayer" unique_id=991416378]
 offset_left = 1585.0
 offset_top = 941.0
 offset_right = 1836.0
@@ -229,12 +229,12 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_01j2m")
 theme_override_styles/hover = SubResource("StyleBoxFlat_8wqor")
 text = "Skip"
 
-[node name="Walls" type="StaticBody2D" parent="."]
+[node name="Walls" type="StaticBody2D" parent="." unique_id=2061323579]
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Walls"]
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Walls" unique_id=33263832]
 polygon = PackedVector2Array(1921, 5, 1921, 772, 2026, 772, 2026, -67, -71, -67, -71, 760, -2, 760, -2, 0)
 
-[node name="Overlay2" type="ColorRect" parent="."]
+[node name="Overlay2" type="ColorRect" parent="." unique_id=1404464476]
 z_index = 6
 offset_left = -2.0
 offset_top = -1007.0
@@ -242,7 +242,7 @@ offset_right = 4969.0
 offset_bottom = 1091.0
 color = Color(0, 0, 0, 0.38039216)
 
-[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="."]
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1511083795]
 stream = ExtResource("7_0f06d")
 parameters/looping = true
 
