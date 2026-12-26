@@ -51,7 +51,7 @@ func _update_bg_sfx():
 			fade_out(bgm_high, 1.0)
 			fade_in(bgm_low, 1.0)
 
-func fade_in(audio: AudioStreamPlayer, duration = 1.0, target_db = -10.0):
+func fade_in(audio: AudioStreamPlayer, duration = 1.0, target_db = 1.0):
 	audio.volume_db = -40
 	audio.play()
 	

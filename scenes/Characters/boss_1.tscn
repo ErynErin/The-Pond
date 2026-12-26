@@ -1090,13 +1090,13 @@ bus = &"SFX"
 
 [node name="Audio_HighHealth" type="AudioStreamPlayer" parent="." unique_id=2036563781]
 stream = ExtResource("211_c11jh")
-volume_db = -15.0
+volume_db = 1.0
 bus = &"Background Music"
 parameters/looping = true
 
 [node name="Audio_LowHealth" type="AudioStreamPlayer" parent="." unique_id=248391608]
 stream = ExtResource("212_0pmju")
-volume_db = -15.0
+volume_db = 1.0
 bus = &"Background Music"
 parameters/looping = true
 

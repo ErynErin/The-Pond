@@ -496,20 +496,21 @@ scale = Vector2(0.78, 0.78)
 
 [node name="BGM" type="AudioStreamPlayer" parent="." unique_id=2028491770]
 stream = ExtResource("26_pjge1")
-volume_db = -10.0
+volume_db = 1.0
 autoplay = true
 bus = &"Background Music"
 parameters/looping = true
 
 [node name="BGM2" type="AudioStreamPlayer" parent="." unique_id=1795295680]
 stream = ExtResource("33_rgvmy")
-volume_db = -18.0
+volume_db = 1.0
 autoplay = true
 bus = &"Background Music"
 parameters/looping = true
 
 [node name="BGM3" type="AudioStreamPlayer" parent="." unique_id=155659344]
 stream = ExtResource("34_bw38j")
+volume_db = 1.0
 bus = &"Background Music"
 
 [node name="Boss Dialogue Area" type="Area2D" parent="." unique_id=880574229]

@@ -598,8 +598,9 @@ collision_layer = 0
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=386355818]
 stream = ExtResource("20_ssd1q")
-volume_db = -10.0
+volume_db = 1.0
 autoplay = true
+bus = &"Background Music"
 parameters/looping = true
 
 [node name="Path2D2" parent="." unique_id=1617761417 instance=ExtResource("31_ce7ql")]

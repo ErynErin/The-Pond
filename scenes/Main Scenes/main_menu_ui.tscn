@@ -210,6 +210,7 @@ bus = &"SFX"
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=655880361]
 stream = ExtResource("14_2r6tj")
+volume_db = 1.0
 bus = &"Background Music"
 parameters/looping = true
 

@@ -803,7 +803,7 @@ position = Vector2(15753, -186)
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1799218380]
 process_mode = 3
 stream = ExtResource("41_2g62o")
-volume_db = -20.0
+volume_db = 1.0
 autoplay = true
 bus = &"Background Music"
 parameters/looping = true

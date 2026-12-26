@@ -76,7 +76,23 @@ text = "Backgound Music"
 
 [node name="Music_Slider" type="HSlider" parent="VBoxContainer" unique_id=1485721918]
 layout_mode = 2
+step = 0.25
+tick_count = 41
+ticks_on_borders = true
 value = 50.0
+
+[node name="Music_Default_Marker" type="ColorRect" parent="VBoxContainer/Music_Slider" unique_id=1485721920]
+z_index = 2
+anchors_preset = 5
+anchor_left = 0.775
+anchor_right = 0.775
+offset_left = -2.0
+offset_top = 4.0
+offset_right = 2.0
+offset_bottom = 20.0
+mouse_filter = 2
+tooltip_text = "Default music volume: 1 dB"
+color = Color(1, 0.85, 0.3, 1)
 
 [node name="SFX Label" type="Label" parent="VBoxContainer" unique_id=1443446494]
 layout_mode = 2
@@ -89,7 +105,23 @@ text = "Sound Effects"
 
 [node name="SFX_Slider" type="HSlider" parent="VBoxContainer" unique_id=1239795386]
 layout_mode = 2
+step = 0.25
+tick_count = 41
+ticks_on_borders = true
 value = 50.0
+
+[node name="SFX_Default_Marker" type="ColorRect" parent="VBoxContainer/SFX_Slider" unique_id=1239795388]
+z_index = 2
+anchors_preset = 5
+anchor_left = 0.75
+anchor_right = 0.75
+offset_left = -2.0
+offset_top = 4.0
+offset_right = 2.0
+offset_bottom = 20.0
+mouse_filter = 2
+tooltip_text = "Default sound effects volume: 0 dB"
+color = Color(1, 0.85, 0.3, 1)
 
 [node name="Exit" type="Button" parent="." unique_id=600737500]
 layout_mode = 1

@@ -745,7 +745,7 @@ bus = &"SFX"
 
 [node name="BGM" type="AudioStreamPlayer" parent="." unique_id=393204657]
 stream = ExtResource("25_nnul5")
-volume_db = -8.0
+volume_db = 1.0
 autoplay = true
 bus = &"Background Music"
 parameters/looping = true

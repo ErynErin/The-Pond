@@ -244,6 +244,8 @@ color = Color(0, 0, 0, 0.38039216)
 
 [node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=1511083795]
 stream = ExtResource("7_0f06d")
+volume_db = 1.0
+bus = &"Background Music"
 parameters/looping = true
 
 [connection signal="finished" from="VideoStreamPlayer" to="." method="_on_video_stream_player_finished"]
