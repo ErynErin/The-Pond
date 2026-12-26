@@ -78,7 +78,7 @@ func _handle_follow_state(delta):
 		return
 	
 	var direct = global_position.direction_to(player.global_position)
-	global_position.x += direct.x * FOLLOW_SPEED * delta
+	velocity.x = direct.x * FOLLOW_SPEED
 	if direct.x > 0:
 		direction = 1
 		_flip_sprite()
@@ -91,7 +91,7 @@ func _handle_follow_state(delta):
 func _handle_attack_state(delta):
 	if is_instance_valid(player):
 		var direct = global_position.direction_to(player.global_position)
-		global_position.x += direct.x * FOLLOW_SPEED * delta
+		velocity.x = direct.x * FOLLOW_SPEED
 		if direct.x > 0:
 			direction = 1
 			_flip_sprite()

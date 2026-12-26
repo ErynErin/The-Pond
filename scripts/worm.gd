@@ -30,9 +30,10 @@ func _ready():
 	
 func _physics_process(delta):
 	var direction : Vector2
+	velocity.x = 0.0
 	if is_instance_valid(player) and player_entered and outside:
 		direction = global_position.direction_to(player.global_position)
-		global_position.x += direction.x * actual_speed * delta
+		velocity.x = direction.x * actual_speed
 		sprite_2d.play("crawl")
 		if direction.x < 0:
 			pivot.scale.x = 1
