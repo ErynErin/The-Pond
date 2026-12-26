@@ -9,7 +9,7 @@ func _init() -> void:
 
 func _ready():
 	GameManager.starting_health = GameManager.current_health
-	GameManager.current_scene_path = "res://scenes/Main Scenes/1st_scene.tscn"
+	GameManager.current_scene_path = "res://scenes/Main Scenes/2.6nd_scene.tscn"
 	
 	screen_fade.color.a = 1.0
 	screen_fade.set_z_index(1000)
