@@ -33,7 +33,7 @@ func _physics_process(delta: float) -> void:
 			velocity.x = move_toward(velocity.x, 0, SPEED)
 
 		# Handle jump (double jump support)
-		if Input.is_action_just_pressed("jump") and jumps_left > 1:
+		if Input.is_action_just_pressed("jump") and jumps_left > 0:
 			$JumpAudio.play()
 			velocity.y = JUMP_VELOCITY
 			jumps_left -= 1
