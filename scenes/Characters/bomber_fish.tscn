@@ -279,7 +279,7 @@ shape = SubResource("CapsuleShape2D_rflln")
 collision_layer = 32
 collision_mask = 4
 monitoring = false
-monitorable = false
+monitorable = true
 script = ExtResource("18_0siwv")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="HurtBox"]

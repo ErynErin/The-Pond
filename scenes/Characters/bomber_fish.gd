@@ -151,7 +151,7 @@ func _flip_sprite():
 	else:
 		pivot.scale.x = 1
 
-func _on_hurt(damage_amount: int = 1):
+func take_damage(damage_amount: float) -> void:
 	if is_dying:
 		return
 
