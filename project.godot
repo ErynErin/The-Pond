@@ -16,6 +16,7 @@ config/features=PackedStringArray("4.8", "GL Compatibility")
 
 [autoload]
 
+FontFallbacks="*res://scripts/font_fallbacks.gd"
 InteractionManager="*res://scenes/InteractionManager.tscn"
 GameManager="*res://scenes/game_manager.tscn"
 DialogueManager="*res://addons/dialogue_manager/dialogue_manager.gd"
