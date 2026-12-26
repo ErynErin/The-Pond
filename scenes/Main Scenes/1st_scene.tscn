@@ -7,7 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://btvfpva4ccs2p" path="res://assets/BG/Phase 1/4.png" id="5_78pbs"]
 [ext_resource type="Texture2D" uid="uid://cx2obingrau0c" path="res://assets/BG/Phase 1/5.png" id="6_r3i8x"]
 [ext_resource type="Texture2D" uid="uid://cdn86immannjs" path="res://assets/BG/Phase 1/7.png" id="7_63f74"]
-[ext_resource type="Shader" uid="uid://bwnej1yl2rc5h" path="res://watershader.gdshader" id="8_mqbke"]
+[ext_resource type="Shader" uid="uid://bwnej1yl2rc5h" path="res://assets/Shaders/water_shader.gdshader" id="8_mqbke"]
 [ext_resource type="Texture2D" uid="uid://djskedj43sp1p" path="res://assets/Colliders/P1/scale.png" id="9_1t16b"]
 [ext_resource type="PackedScene" uid="uid://djqedsba3fd0v" path="res://scenes/Moving BG NPCs/moving_bg_npcs.tscn" id="10_ngwab"]
 [ext_resource type="Texture2D" uid="uid://iwggw3st1ihx" path="res://assets/BG/Phase 1/6.png" id="11_7dtgc"]

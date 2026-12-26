@@ -2,10 +2,10 @@
 
 [ext_resource type="Script" uid="uid://bsuo5draq2jgd" path="res://balloons/balloon.gd" id="1_ivs7a"]
 [ext_resource type="Texture2D" uid="uid://dt2obvvo2q08g" path="res://assets/GUI/Dialogue Boxes/fishdb.PNG" id="13_sotek"]
-[ext_resource type="Theme" uid="uid://bxycdq0lkine8" path="res://balloonthemehuhu.tres" id="14_dyxut"]
+[ext_resource type="Theme" uid="uid://bxycdq0lkine8" path="res://assets/Themes/balloon_theme.tres" id="14_dyxut"]
 [ext_resource type="FontFile" uid="uid://chvpvepqarnv6" path="res://assets/Fonts/Tedtadpole-Regular.ttf" id="15_3l04g"]
 [ext_resource type="PackedScene" uid="uid://ckvgyvclnwggo" path="res://addons/dialogue_manager/dialogue_label.tscn" id="16_qyaqu"]
-[ext_resource type="Theme" uid="uid://c72lgfdpdpscu" path="res://teddialoguebutton.tres" id="17_fmdgx"]
+[ext_resource type="Theme" uid="uid://c72lgfdpdpscu" path="res://assets/Themes/dialogue_button_theme.tres" id="17_fmdgx"]
 [ext_resource type="Script" uid="uid://bb52rsfwhkxbn" path="res://addons/dialogue_manager/dialogue_responses_menu.gd" id="18_6a3wp"]
 
 [node name="BossBalloon" type="CanvasLayer"]

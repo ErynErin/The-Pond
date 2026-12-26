@@ -1,6 +1,6 @@
 [gd_scene load_steps=22 format=3 uid="uid://cmole1wjk2k70"]
 
-[ext_resource type="Theme" uid="uid://bxycdq0lkine8" path="res://balloonthemehuhu.tres" id="1_eq7wg"]
+[ext_resource type="Theme" uid="uid://bxycdq0lkine8" path="res://assets/Themes/balloon_theme.tres" id="1_eq7wg"]
 [ext_resource type="Script" uid="uid://bshybnqtmehsh" path="res://scripts/merchant_shop.gd" id="1_nhdr3"]
 [ext_resource type="Texture2D" uid="uid://dd46my82kxtbj" path="res://assets/Merchant Items/P1_health.png" id="3_eq7wg"]
 [ext_resource type="Texture2D" uid="uid://dqur42p46m4dh" path="res://assets/GUI/Menu Assets/Merchant Shop.png" id="3_qyu7k"]

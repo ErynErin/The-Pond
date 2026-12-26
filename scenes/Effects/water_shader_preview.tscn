@@ -1,6 +1,6 @@
 [gd_scene load_steps=6 format=3 uid="uid://cvo2xawq84mh4"]
 
-[ext_resource type="Shader" uid="uid://bwnej1yl2rc5h" path="res://watershader.gdshader" id="1_efs8t"]
+[ext_resource type="Shader" uid="uid://bwnej1yl2rc5h" path="res://assets/Shaders/water_shader.gdshader" id="1_efs8t"]
 [ext_resource type="Texture2D" uid="uid://djskedj43sp1p" path="res://assets/Colliders/P1/scale.png" id="2_shutn"]
 
 [sub_resource type="FastNoiseLite" id="FastNoiseLite_efs8t"]

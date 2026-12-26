@@ -18,10 +18,10 @@
 [ext_resource type="Texture2D" uid="uid://bkim37ua7crcy" path="res://assets/Characters/Squid/SQUID/Squid_IDLE_0013.png" id="15_pdwl7"]
 [ext_resource type="Texture2D" uid="uid://4r0bh3udy14u" path="res://assets/Characters/Squid/SQUID/Squid_IDLE_0014.png" id="16_5pi18"]
 [ext_resource type="Texture2D" uid="uid://ui8ntji77dof" path="res://assets/GUI/Dialogue Boxes/squiddb.PNG" id="28_ije1k"]
-[ext_resource type="Theme" uid="uid://bxycdq0lkine8" path="res://balloonthemehuhu.tres" id="29_ngpxn"]
+[ext_resource type="Theme" uid="uid://bxycdq0lkine8" path="res://assets/Themes/balloon_theme.tres" id="29_ngpxn"]
 [ext_resource type="FontFile" uid="uid://chvpvepqarnv6" path="res://assets/Fonts/Tedtadpole-Regular.ttf" id="30_50dqp"]
 [ext_resource type="PackedScene" uid="uid://ckvgyvclnwggo" path="res://addons/dialogue_manager/dialogue_label.tscn" id="31_dqamj"]
-[ext_resource type="Theme" uid="uid://c72lgfdpdpscu" path="res://teddialoguebutton.tres" id="32_qo2ur"]
+[ext_resource type="Theme" uid="uid://c72lgfdpdpscu" path="res://assets/Themes/dialogue_button_theme.tres" id="32_qo2ur"]
 [ext_resource type="Script" uid="uid://bb52rsfwhkxbn" path="res://addons/dialogue_manager/dialogue_responses_menu.gd" id="33_quvyn"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_mxw73"]

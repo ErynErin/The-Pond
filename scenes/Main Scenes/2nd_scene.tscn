@@ -1,7 +1,7 @@
 [gd_scene load_steps=61 format=4 uid="uid://cfv4f6bi46hrx"]
 
 [ext_resource type="Script" uid="uid://bht730yy73mmk" path="res://scenes/Main Scenes/2nd_scene.gd" id="1_3xvx2"]
-[ext_resource type="Shader" uid="uid://bwnej1yl2rc5h" path="res://watershader.gdshader" id="6_42ul7"]
+[ext_resource type="Shader" uid="uid://bwnej1yl2rc5h" path="res://assets/Shaders/water_shader.gdshader" id="6_42ul7"]
 [ext_resource type="Texture2D" uid="uid://cdbvoy6qxhbpt" path="res://assets/BG/Phase 2/6.png" id="6_lny5s"]
 [ext_resource type="Texture2D" uid="uid://cc6aiqta7j02x" path="res://assets/BG/Phase 2/1.png" id="7_aqdem"]
 [ext_resource type="Texture2D" uid="uid://c532f0y4g6dxb" path="res://assets/BG/Phase 2/7.png" id="7_dj1db"]

@@ -1,11 +1,11 @@
 [gd_scene load_steps=10 format=3 uid="uid://bellb7dsx5xl4"]
 
 [ext_resource type="Script" uid="uid://bsuo5draq2jgd" path="res://balloons/balloon.gd" id="1_6dsu4"]
-[ext_resource type="Theme" uid="uid://bxycdq0lkine8" path="res://balloonthemehuhu.tres" id="2_2ycy5"]
+[ext_resource type="Theme" uid="uid://bxycdq0lkine8" path="res://assets/Themes/balloon_theme.tres" id="2_2ycy5"]
 [ext_resource type="Texture2D" uid="uid://ofero1p2qhwa" path="res://assets/GUI/Dialogue Boxes/Tutorial_DialogueBox2.PNG" id="2_vjafi"]
 [ext_resource type="FontFile" uid="uid://chvpvepqarnv6" path="res://assets/Fonts/Tedtadpole-Regular.ttf" id="3_310f3"]
 [ext_resource type="PackedScene" uid="uid://ckvgyvclnwggo" path="res://addons/dialogue_manager/dialogue_label.tscn" id="4_rd2j8"]
-[ext_resource type="Theme" uid="uid://c72lgfdpdpscu" path="res://teddialoguebutton.tres" id="5_6vdnj"]
+[ext_resource type="Theme" uid="uid://c72lgfdpdpscu" path="res://assets/Themes/dialogue_button_theme.tres" id="5_6vdnj"]
 [ext_resource type="Script" uid="uid://bb52rsfwhkxbn" path="res://addons/dialogue_manager/dialogue_responses_menu.gd" id="6_yjeio"]
 
 [sub_resource type="Theme" id="Theme_4emby"]

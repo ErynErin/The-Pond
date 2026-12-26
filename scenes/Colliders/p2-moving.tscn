@@ -1,7 +1,7 @@
 [gd_scene load_steps=7 format=3 uid="uid://8cmfe7p7qtwt"]
 
 [ext_resource type="Script" uid="uid://c7b6yy075t0a2" path="res://scenes/Colliders/p_1_moving.gd" id="1_hneu4"]
-[ext_resource type="Texture2D" uid="uid://ceneb6i0b2nc1" path="res://11.png" id="2_hneu4"]
+[ext_resource type="Texture2D" uid="uid://ceneb6i0b2nc1" path="res://assets/Colliders/phase_2_moving.png" id="2_hneu4"]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ab58e"]
 radius = 40.0

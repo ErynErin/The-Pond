@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://2ob6q7mla4x5"
-path="res://.godot/imported/13.png-66929265407a0489cc94e5e5f1f20b17.ctex"
+uid="uid://ceneb6i0b2nc1"
+path="res://.godot/imported/11.png-996808646e13b7bfabf66f1b22a950cc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://13.png"
-dest_files=["res://.godot/imported/13.png-66929265407a0489cc94e5e5f1f20b17.ctex"]
+source_file="res://assets/Colliders/phase_2_moving.png"
+dest_files=["res://.godot/imported/11.png-996808646e13b7bfabf66f1b22a950cc.ctex"]
 
 [params]
 

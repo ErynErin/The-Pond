@@ -13,10 +13,10 @@
 [ext_resource type="Texture2D" uid="uid://cf8rffm27bgo2" path="res://assets/Characters/Angler Fish/fb idle/idle0009.png" id="11_u8gfd"]
 [ext_resource type="Texture2D" uid="uid://4kj4ghvku5my" path="res://assets/Characters/Angler Fish/fb idle/idle0010.png" id="12_mrtsa"]
 [ext_resource type="Texture2D" uid="uid://dt2obvvo2q08g" path="res://assets/GUI/Dialogue Boxes/fishdb.PNG" id="28_mxowq"]
-[ext_resource type="Theme" uid="uid://bxycdq0lkine8" path="res://balloonthemehuhu.tres" id="29_sp7e2"]
+[ext_resource type="Theme" uid="uid://bxycdq0lkine8" path="res://assets/Themes/balloon_theme.tres" id="29_sp7e2"]
 [ext_resource type="FontFile" uid="uid://chvpvepqarnv6" path="res://assets/Fonts/Tedtadpole-Regular.ttf" id="30_vk8f5"]
 [ext_resource type="PackedScene" uid="uid://ckvgyvclnwggo" path="res://addons/dialogue_manager/dialogue_label.tscn" id="31_bt6ep"]
-[ext_resource type="Theme" uid="uid://c72lgfdpdpscu" path="res://teddialoguebutton.tres" id="32_sxf3a"]
+[ext_resource type="Theme" uid="uid://c72lgfdpdpscu" path="res://assets/Themes/dialogue_button_theme.tres" id="32_sxf3a"]
 [ext_resource type="Script" uid="uid://bb52rsfwhkxbn" path="res://addons/dialogue_manager/dialogue_responses_menu.gd" id="33_dinfd"]
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_avrl3"]
