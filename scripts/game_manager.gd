@@ -38,35 +38,34 @@ func load_to_scene(next_scene: String):
 	get_tree().change_scene_to_file.call_deferred("res://scenes/Main Scenes/loading_scene.tscn")
 
 func add_hunger():
-	if hunger != 5:
-		hunger += 1
-		print("hunger:", hunger)
-		var current_scene = get_tree().current_scene
-		var hunger_lower_bar = current_scene.get_node("GUI/hunger lower bar")
-		match hunger:
-			1:
-				hunger_lower_bar.region_rect = Rect2(0, 0, 215, 1000)
-				hunger_lower_bar.size.x = 54.0
-				print("num 1")
-			2:
-				hunger_lower_bar.region_rect = Rect2(0, 0, 410, 1000)
-				hunger_lower_bar.size.x = 102.0
-				print("num 2")
-			3:
-				hunger_lower_bar.region_rect = Rect2(0, 0, 600, 1000)
-				hunger_lower_bar.size.x = 150.0
-				print("num 3")
-			4:
-				hunger_lower_bar.region_rect = Rect2(0, 0, 790, 1000)
-				hunger_lower_bar.size.x = 198.0
-				print("num 4")
-			5:
-				hunger_lower_bar.region_rect = Rect2(0, 0, 0, 0)
-				hunger_lower_bar.size.x = 250.0
-				print("num 5")
-	else:
-		hunger += 1
-		print("hunger: ", hunger, "more than 5")
+	if hunger >= 5:
+		return
+
+	hunger += 1
+	print("hunger:", hunger)
+	var current_scene = get_tree().current_scene
+	var hunger_lower_bar = current_scene.get_node("GUI/hunger lower bar")
+	match hunger:
+		1:
+			hunger_lower_bar.region_rect = Rect2(0, 0, 215, 1000)
+			hunger_lower_bar.size.x = 54.0
+			print("num 1")
+		2:
+			hunger_lower_bar.region_rect = Rect2(0, 0, 410, 1000)
+			hunger_lower_bar.size.x = 102.0
+			print("num 2")
+		3:
+			hunger_lower_bar.region_rect = Rect2(0, 0, 600, 1000)
+			hunger_lower_bar.size.x = 150.0
+			print("num 3")
+		4:
+			hunger_lower_bar.region_rect = Rect2(0, 0, 790, 1000)
+			hunger_lower_bar.size.x = 198.0
+			print("num 4")
+		5:
+			hunger_lower_bar.region_rect = Rect2(0, 0, 0, 0)
+			hunger_lower_bar.size.x = 250.0
+			print("num 5")
 
 func add_health():
 	max_health += 20
