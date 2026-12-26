@@ -23,6 +23,7 @@ var state_timer: float = 0.0
 var distance_traveled: float = 0.0
 var direction: float = 1.0
 var enemy_health = 30
+var is_dying: bool = false
 var is_player_in_range: bool = false
 var attack_count: int = 0
 
@@ -151,10 +152,14 @@ func _flip_sprite():
 		pivot.scale.x = 1
 
 func _on_hurt(damage_amount: int = 1):
+	if is_dying:
+		return
+
 	enemy_health -= damage_amount
 	animation_player.play("hurt")
 	
 	if enemy_health <= 0:
+		is_dying = true
 		sprite_2d.play("death")
 		await sprite_2d.animation_finished
 		

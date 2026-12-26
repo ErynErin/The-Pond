@@ -6,6 +6,7 @@ const POISON_DURATION = 6.0
 
 var actual_speed: float = 0.0
 var enemy_health = 40
+var is_dying: bool = false
 var player_entered: bool = true
 var is_poisoned: bool = false
 var player_in_bite_range: bool = false
@@ -55,10 +56,14 @@ func _physics_process(delta):
 	move_and_slide()
 	
 func take_damage(damage: float) -> void:
+	if is_dying:
+		return
+
 	enemy_health -= damage
 	animation_player.play("hurt")
 	print("Remaining Worm Health: ", enemy_health)
 	if enemy_health <= 0:
+		is_dying = true
 		$AudioStreamPlayer2.play()
 		await $AudioStreamPlayer2.finished
 		var coin_instance = coin_scene.instantiate()
