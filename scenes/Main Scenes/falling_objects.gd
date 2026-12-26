@@ -11,6 +11,8 @@ var spawn_toggle = false
 var time_left = game_duration
 var rng = RandomNumberGenerator.new()
 var active_items = {} # Tracks currently falling items
+var countdown_timer: Timer
+var transition_started: bool = false
 
 func _ready() -> void:
 	rng.randomize()
@@ -21,24 +23,27 @@ func _ready() -> void:
 func start_timer() -> void:
 	timer_label.text = format_time(time_left)
 
-	var t = Timer.new()
-	t.wait_time = 1.0
-	t.one_shot = false
-	add_child(t)
-	t.timeout.connect(_on_second_passed)
-	t.start()
+	countdown_timer = Timer.new()
+	countdown_timer.wait_time = 1.0
+	countdown_timer.one_shot = false
+	add_child(countdown_timer)
+	countdown_timer.timeout.connect(_on_second_passed)
+	countdown_timer.start()
 	
 	await get_tree().create_timer(10).timeout
 	spawn_enemies()
 	setup_enemy_spawner()
 
 func _on_second_passed() -> void:
-	time_left -= 1
+	if transition_started:
+		return
+
+	time_left = max(time_left - 1, 0)
 	timer_label.text = format_time(time_left)
 
-	if time_left < 0:
-		time_left = 0
-		timer_label.text = "0:00"
+	if time_left == 0:
+		transition_started = true
+		countdown_timer.stop()
 		await $"..".fade_in_screen()
 		GameManager.load_to_scene("res://scenes/Main Scenes/2.6nd_scene.tscn")
 
