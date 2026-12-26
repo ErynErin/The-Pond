@@ -129,7 +129,7 @@ func update_raycast_direction():
 	wall_ray.target_position = Vector2(150 * direction, 0)
 	wall_ray.force_raycast_update()
 
-func change_state(new_state: State):
+func change_state(new_state: State, start_state_dialogue: bool = true):
 	if current_state == State.DEATH:
 		return
 	
@@ -182,7 +182,7 @@ func change_state(new_state: State):
 			# Disable back hitbox - not vulnerable
 			back_hurtbox.set_deferred("monitoring", false)
 			back_hurtbox.set_deferred("monitorable", false)
-			if chase_cycle_count == 1:
+			if start_state_dialogue and chase_cycle_count == 1:
 				start_dialogue("p2_fighting")
 		State.LIGHTS_OFF:
 			print("Entering LIGHTS_OFF")
@@ -190,7 +190,8 @@ func change_state(new_state: State):
 			# Disable back hitbox
 			back_hurtbox.set_deferred("monitoring", false)
 			back_hurtbox.set_deferred("monitorable", false)
-			start_dialogue("p2_dark")
+			if start_state_dialogue:
+				start_dialogue("p2_dark")
 		State.ATTACK:
 			print("Entering ATTACK")
 			velocity.x = 0
@@ -342,10 +343,8 @@ func _handle_attack_state(delta):
 			return
 		
 		print("Attack finished → Returning to ", State.keys()[state_before_attack])
-		current_state = state_before_attack
-		state_timer = 0.0
+		change_state(state_before_attack, false)
 		GameManager.set_player_movable(true)
-		animated_sprite.play("run")
 
 # ============================================================
 # ATTACK RANGE CHECK
