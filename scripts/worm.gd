@@ -98,7 +98,7 @@ func _on_player_detector_body_exited(body: Node2D) -> void:
 func _on_timer_timeout() -> void:
 	if is_instance_valid(player) and is_poisoned:
 		GameManager.take_damage(POISON_DAMAGE_PER_TICK)
-		player._on_hurt_box_area_entered(null)
+		player.play_hurt_feedback()
 
 func _on_bite_box_area_entered(area) -> void:
 	if area.owner != null and area.owner.is_in_group("player"):

@@ -94,11 +94,7 @@ func take_damage(damage: float):
 	GameManager.take_damage(damage)
 
 func _on_hurt_box_area_entered(area) -> void:
-	animation_player.play("hurt")
-	
-	var hurt_audio = $HurtAudio 
-	hurt_audio.pitch_scale = randf_range(0.9, 1.4)
-	hurt_audio.play()
+	play_hurt_feedback()
 	
 	if area and area.owner:   
 		print("Hit by: ", area.owner.name)
@@ -122,6 +118,13 @@ func _on_hurt_box_area_entered(area) -> void:
 			take_damage(10)
 		elif "Minigame" == area.owner.name:
 			take_damage(5)
+
+func play_hurt_feedback() -> void:
+	animation_player.play("hurt")
+
+	var hurt_audio = $HurtAudio
+	hurt_audio.pitch_scale = randf_range(0.9, 1.4)
+	hurt_audio.play()
 
 func _on_player_died():
 	$DeathAudio.play()

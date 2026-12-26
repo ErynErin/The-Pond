@@ -183,4 +183,4 @@ func _on_hit_box_area_entered(area) -> void:
 	if current_state == State.ATTACK:
 		if area.owner.is_in_group("player"):
 			GameManager.take_damage(10.0)
-			player._on_hurt_box_area_entered(null)
+			player.play_hurt_feedback()

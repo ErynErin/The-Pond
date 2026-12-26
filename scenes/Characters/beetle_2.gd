@@ -177,7 +177,7 @@ func _on_hit_box_area_entered(area) -> void:
 			print("*** PLAYER'S HURTBOX WAS HIT ***")
 			player_was_hit = true
 			GameManager.take_damage(10.0)
-			player._on_hurt_box_area_entered(null)
+			player.play_hurt_feedback()
 
 func notify_player_hit() -> void:
 	if current_state == State.ATTACK and not player_was_hit:
